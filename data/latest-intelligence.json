@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T15:58:25.158Z",
+  "generatedAt": "2026-11-30T19:54:01.087Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/08/31",
-    "through": "2026/11/29",
+    "from": "2026/09/01",
+    "through": "2026/11/30",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,194 +11,195 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43107420",
-      "title": "Generic Long-Acting Injectables for the Management of Schizophrenia: Expert Opinion Informed by a Targeted Literature Review.",
-      "journal": "Neuropsychiatric disease and treatment",
-      "publicationDate": "2026",
+      "id": "43111334",
+      "title": "Turning cancer strategies into reality: the evolving role of pharmacy professionals, precision medicine, healthcare technology, and innovation.",
+      "journal": "The International journal of pharmacy practice",
+      "publicationDate": "2026 Nov 30",
       "authors": [
-        "Agid O",
-        "Correll CU",
-        "Fagiolini A"
+        "Walker A",
+        "Dalby M",
+        "Jupp J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107420/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111334/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
     },
     {
-      "id": "43107261",
-      "title": "A Narrative Review of Biologic Assisted Allergen Immunotherapy in Atopic Dermatitis and Food Allergy Mediated by IgE.",
-      "journal": "Journal of asthma and allergy",
-      "publicationDate": "2026",
+      "id": "43111134",
+      "title": "Out-of-pocket health spending, governance capacity, and antibiotic-use composition: Global evidence from the WHO AWaRe framework.",
+      "journal": "Social science & medicine (1982)",
+      "publicationDate": "2026 Nov 24",
       "authors": [
-        "Li H",
-        "Wu M",
-        "Liu P"
+        "Benli M",
+        "Değerli H",
+        "Acar Y"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107261/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111134/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
     },
     {
-      "id": "43107228",
-      "title": "Therapeutic drug monitoring of aminoglycosides: Is achieving PK/PD targets associated with better clinical outcomes in patients with cystic fibrosis?",
-      "journal": "Therapeutic advances in infectious disease",
-      "publicationDate": "2026 Jan-Dec",
+      "id": "43111060",
+      "title": "Involving children and young people in health and wellbeing research: A scoping review.",
+      "journal": "Public health",
+      "publicationDate": "2026 Nov 29",
       "authors": [
-        "Elajez R",
-        "Bakdach D",
-        "Hussein M"
+        "Okolie O",
+        "Whistance M",
+        "Lee M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107228/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111060/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
     },
     {
-      "id": "43107182",
-      "title": "Semaglutide and cardio-renal protection: Mechanistic insights from FLOW, SELECT and the NHE3 paradox.",
-      "journal": "Therapeutic advances in endocrinology and metabolism",
-      "publicationDate": "2026",
+      "id": "43111038",
+      "title": "Cycloastragenol ameliorates asthmatic airway inflammation and attenuates NLRP3/Caspase-1/GSDMD-related pyroptotic signaling in alveolar macrophages.",
+      "journal": "International immunopharmacology",
+      "publicationDate": "2026 Nov 29",
       "authors": [
-        "Kabir A",
-        "Mouree TZ",
-        "Das M"
+        "Chai X",
+        "He J",
+        "Ruan Z"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107182/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111038/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
     },
     {
-      "id": "43107139",
-      "title": "Lithium-based biomaterials for bone regeneration: A Dose-Space-Time-Host framework for immunometabolic control.",
-      "journal": "Materials today. Bio",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Wang J",
-        "Zhu M",
-        "Wang W"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107139/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
-    },
-    {
-      "id": "43107119",
-      "title": "A cross-sectional study of prioritization, diversity, and equity among vulnerable patient categories: insights from the VIP-care project in community pharmacies.",
-      "journal": "Exploratory research in clinical and social pharmacy",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Abbas Z",
-        "Sacre H",
-        "Haddad C"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107119/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
-    },
-    {
-      "id": "43107097",
-      "title": "Designing a person-centered community pharmacy cardiovascular disease risk screening service in Saudi Arabia: A discrete choice experiment.",
-      "journal": "Preventive medicine reports",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Alharbi SS",
-        "Alotaibi AF"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107097/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
-    },
-    {
-      "id": "43107051",
-      "title": "Liver sinusoidal endothelial cell-conditioned media promote Kupffer cell-associated features in THP-1-derived macrophages.",
-      "journal": "NAM journal",
-      "publicationDate": "2026",
-      "authors": [
-        "Geiller B",
-        "Jellali R",
-        "Legallais C"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43107051/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
-    },
-    {
-      "id": "43106786",
-      "title": "Competency assessment of the 'on call' pharmacist workforce.",
-      "journal": "Journal of the Intensive Care Society",
+      "id": "43111018",
+      "title": "Investigating in vivo pharmacokinetic cross-talk between venetoclax and metformin employing a customized UHPLC-MS/MS approach: Insights into potential mechanisms.",
+      "journal": "Journal of pharmaceutical and biomedical analysis",
       "publicationDate": "2026 Nov 26",
       "authors": [
-        "Morgan S",
-        "Coupe E"
+        "Khan N",
+        "Rishi V",
+        "Ajabiya J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106786/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111018/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
     },
     {
-      "id": "43106733",
-      "title": "AI Driven Drug Discovery and Pharmaceutical Development: A Critical Review of Regulatory Validation, GMP Translation, and Industrial Pharmacy Readiness.",
-      "journal": "Drug development and industrial pharmacy",
+      "id": "43110996",
+      "title": "Do antidepressants increase healthcare use? Evidence from 750,000 patients with persistent physical symptoms.",
+      "journal": "Psychiatry research",
       "publicationDate": "2026 Nov 28",
       "authors": [
-        "Chauhan Y",
-        "Lathia N",
-        "Sagwal Verma R"
+        "Chen IM",
+        "Liao SC",
+        "Huang WC"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106733/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43110996/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
     },
     {
-      "id": "43106723",
-      "title": "Economic Evidence for Critical Care Clinical Pharmacy Services: A Narrative Review.",
-      "journal": "Journal of the American College of Clinical Pharmacy : JACCP",
-      "publicationDate": "2026 Dec",
+      "id": "43110967",
+      "title": "Use of teach-back in patient-provider communication during first-dispensing consultations in community pharmacies.",
+      "journal": "Patient education and counseling",
+      "publicationDate": "2026 Nov 26",
       "authors": [
-        "Heavner MS",
-        "Ross S",
-        "Smith SE"
+        "Van Hooijdonk CMJ",
+        "Türkmen Ö",
+        "Van Dijk L"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106723/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43110967/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
     },
     {
-      "id": "43106630",
-      "title": "A unified deep reinforcement learning framework for precision dosing across multiple drugs: a proof of concept.",
-      "journal": "Journal of pharmacokinetics and pharmacodynamics",
+      "id": "43110953",
+      "title": "[Collaboration between Primary Care and Community Pharmacy in Castilla y León, Spain: The RelAPriFar-CyL Study].",
+      "journal": "Atencion primaria",
       "publicationDate": "2026 Nov 28",
       "authors": [
-        "Sánchez F",
-        "Otalvaro J",
-        "Hovd M"
+        "González-Rodríguez VM",
+        "Menacho-Miguel D",
+        "Rodríguez-Martín MC"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106630/",
-      "retrievedAt": "2026-11-29T15:58:25.158Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43110953/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
+    },
+    {
+      "id": "43110951",
+      "title": "Parental acceptability of intranasal influenza vaccination: a school-based survey of 14,555 questionnaires in a French metropolitan area.",
+      "journal": "Vaccine",
+      "publicationDate": "2026 Nov 28",
+      "authors": [
+        "Prazuck T",
+        "Odion L",
+        "Seve A"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43110951/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
+    },
+    {
+      "id": "43110945",
+      "title": "Beyond LIMK2: From structure-guided discovery to systems-level identification of multi-target therapeutic leads for glaucoma.",
+      "journal": "Computational biology and chemistry",
+      "publicationDate": "2026 Nov 26",
+      "authors": [
+        "Nagarajan H",
+        "Ranganathan S",
+        "Poopandi S"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43110945/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
+    },
+    {
+      "id": "43110900",
+      "title": "Pharmacokinetics and PK/PD relationship of orbifloxacin against MRSA in piglets.",
+      "journal": "Research in veterinary science",
+      "publicationDate": "2026 Nov 29",
+      "authors": [
+        "Tao MT",
+        "Yao X",
+        "Zhou YF"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43110900/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
+    },
+    {
+      "id": "43110797",
+      "title": "Retraction notice to \"Reframing 'best-buy' integrated infection prevention and control-antimicrobial stewardship as a capability maturity agenda for resource-limited hospitals\" [J Hosp Infect 173 (2026) 332-334].",
+      "journal": "The Journal of hospital infection",
+      "publicationDate": "2026 Nov 28",
+      "authors": [
+        "Srikanth M",
+        "Vijayasimha M"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43110797/",
+      "retrievedAt": "2026-11-30T19:54:01.087Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
