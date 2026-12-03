@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T03:53:29.107Z",
+  "generatedAt": "2026-12-03T08:37:38.959Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/03",
-    "through": "2026/12/02",
+    "from": "2026/09/04",
+    "through": "2026/12/03",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,194 +11,195 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43118436",
-      "title": "Comparative analysis of neurosurgical stereotactic platforms with application to gene and cell therapy delivery for temporal lobe epilepsy and translation to clinical practice.",
-      "journal": "Neurosurgical focus",
-      "publicationDate": "2026 Dec 1",
+      "id": "43126813",
+      "title": "Mechanistic Analyses and Physiologically-Based Pharmacokinetic Modeling of Fruit Juice-Drug Interactions to Enable Quantitative Predictions.",
+      "journal": "Clinical pharmacology and therapeutics",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Feller C",
-        "Young SC",
-        "Gupta K"
+        "Yuan Q",
+        "Wu X",
+        "Varma MVS"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118436/",
-      "retrievedAt": "2026-12-02T03:53:29.106Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126813/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43118404",
-      "title": "Integration of desirable difficulties into a pharmacology practical class: academic grit and resilience in undergraduates.",
-      "journal": "Advances in physiology education",
-      "publicationDate": "2026 Dec 1",
+      "id": "43126789",
+      "title": "Four-Factor Prothrombin Complex Concentrate Dosing for Perioperative Bleeding in Cardiac Surgery Using Cardiopulmonary Bypass.",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
+      "publicationDate": "2026 Oct 24",
       "authors": [
-        "Liu J",
-        "Hu X",
-        "Wang J"
+        "Metheney HM",
+        "Suh K",
+        "Kaczorowski DJ"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118404/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126789/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43118374",
-      "title": "ASKB589, a Novel Anti-Claudin 18.2 Antibody, Plus Capecitabine/Oxaliplatin With PD-1 Blockade as First-Line Therapy for Gastric and Gastroesophageal Junction Adenocarcinoma: Two Phase I/II Trials.",
-      "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
-      "publicationDate": "2026 Dec 1",
+      "id": "43126744",
+      "title": "Emotions experienced during the medication administration process: Perspectives of neonatal nurses.",
+      "journal": "Journal of pediatric nursing",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Peng Z",
-        "Gong J",
-        "Wang J"
+        "Coşkun Şimşek D",
+        "Bahçecioğlu Turan G",
+        "Taşkin E"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118374/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126744/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43118348",
-      "title": "Pharmacology, folklore, and the cannabis entourage effect: do cannabidiol or select terpenes reliably alter the clinical effects of THC?",
-      "journal": "Pharmaceutical biology",
-      "publicationDate": "2026 Dec",
+      "id": "43126737",
+      "title": "Platelet-rich plasma preparation using four open protocols and two commercial systems.",
+      "journal": "Farmacia hospitalaria : organo oficial de expresion cientifica de la Sociedad Espanola de Farmacia Hospitalaria",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Cogan PS"
+        "Palanques-Pastor T",
+        "Aguilar Gallardo CE",
+        "Bonora-Centelles A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118348/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126737/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43118312",
-      "title": "Serum Tears in Dry Eye Disease: Access Barriers in the Compounding-Pharmacy Dispensing Model.",
-      "journal": "Eye & contact lens",
-      "publicationDate": "2026 Dec 1",
+      "id": "43126726",
+      "title": "A decade of real-world safety surveillance of the CVRx Barostim baroreflex activation therapy system: A disproportionality and device-generation analysis of the FDA MAUDE database (June 2016 to June 2026).",
+      "journal": "Cardiovascular revascularization medicine : including molecular interventions",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Dabre Z",
-        "Sheth T",
-        "Sarwar M"
+        "Aldib LS",
+        "Hammadeh BM",
+        "Khraisat O"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118312/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126726/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43118301",
-      "title": "Bacteremia and systemic inflammatory response syndrome in systemically ill goats presented to a veterinary teaching hospital.",
-      "journal": "Journal of veterinary internal medicine",
-      "publicationDate": "2026 Nov 2",
+      "id": "43126542",
+      "title": "Precision rifampin (P-RIF) trial: study protocol for personalised rifampin dosing based on urinary kinetics in children and adults with tuberculosis.",
+      "journal": "BMJ open",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Payette F",
-        "Fecteau ME",
-        "Romero CH"
+        "Gemayel F",
+        "Payne T",
+        "Lukumay S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118301/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126542/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43118204",
-      "title": "Curcumin attenuates inflammation and apoptosis in sepsis-induced liver injury: Insights into PI3K/Akt signaling from network pharmacology and experimental validation.",
-      "journal": "PloS one",
-      "publicationDate": "2026",
+      "id": "43126470",
+      "title": "Scutellaria baicalensis Georgi-Gardenia jasminoides J.Ellis Herb Pair Reduces Synovial Hyperplasia by Modulating SIRT5-Associated Mitochondrial Fission in Experimental Arthritis.",
+      "journal": "Phytotherapy research : PTR",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Wang H",
-        "Zhang Q",
-        "Sun M"
+        "Wang S",
+        "Wei Y",
+        "Gan P"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118204/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126470/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43118197",
-      "title": "Expanding pharmacists' clinical roles in general practice: An international systematic review.",
-      "journal": "PloS one",
-      "publicationDate": "2026",
+      "id": "43126453",
+      "title": "Xiaoyao Pill prevents emotional and cognitive dysfunction caused by acute sleep deprivation in association with serotonergic regulation in the raphe nuclei.",
+      "journal": "Journal of ethnopharmacology",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Amir A",
-        "Shokr H",
-        "Hindi AMK"
+        "Lan J",
+        "Ran M",
+        "Cheng L"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43118197/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126453/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43117897",
-      "title": "Machine learning-guided precision dosing: Current evidence and relevance to Indian clinical practice-A systematic review.",
-      "journal": "Indian journal of pharmacology",
-      "publicationDate": "2026 Nov 24",
+      "id": "43126452",
+      "title": "TianZhuHuangSan ameliorates inflammatory bowel disease accompanied with anxiety/depression-like behaviors in mice: a microbiota-associated contribution and butyrate/HDAC-related changes.",
+      "journal": "Journal of ethnopharmacology",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Syiem RP",
-        "Marak MD",
-        "Nongkynrih BS"
+        "Liu X",
+        "Gai C",
+        "Sun Z"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117897/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126452/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43117890",
-      "title": "Pharmacovigilance and materiovigilance in India: A comparative analysis of performance, challenges, and integration.",
-      "journal": "Indian journal of pharmacology",
-      "publicationDate": "2026 Nov 24",
+      "id": "43126441",
+      "title": "Patterns of Medically Important Antimicrobial Use Among Companion Dogs in the Golden Retriever Lifetime Study, 2012-2024.",
+      "journal": "Veterinary journal (London, England : 1997)",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Gondale PB",
-        "Gattani SG",
-        "Diwate JM"
+        "Idris I",
+        "Awosile B"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117890/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126441/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43117889",
-      "title": "Trends and quality of spontaneous adverse drug reaction reporting under the pharmacovigilance program of India: A comprehensive 5-year analysis from a tertiary care center.",
-      "journal": "Indian journal of pharmacology",
-      "publicationDate": "2026 Nov 24",
+      "id": "43126366",
+      "title": "GW8510 retains antiviral activity against acyclovir-resistant herpes simplex virus 1 and synergistically enhances acyclovir-mediated viral suppression.",
+      "journal": "Antiviral research",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Chindhalore CA",
-        "Pradhan KV",
-        "Dakhale GN"
+        "Madavaraju K",
+        "Yadavalli T",
+        "Singh M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117889/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126366/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     },
     {
-      "id": "43117803",
-      "title": "A systematic review evaluating collaborative interventions to reduce potentially inappropriate prescribing for older adults with polypharmacy.",
-      "journal": "The International journal of pharmacy practice",
-      "publicationDate": "2026 Dec 1",
+      "id": "43126325",
+      "title": "Preclinical safety and pharmacokinetics of an ultra-long-acting injectable formulation for dual HIV prevention and contraception.",
+      "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+      "publicationDate": "2026 Dec 2",
       "authors": [
-        "Liu L",
-        "Aspden T",
-        "Harrison J"
+        "Massud I",
+        "Young IC",
+        "Vera A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43117803/",
-      "retrievedAt": "2026-12-02T03:53:29.107Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43126325/",
+      "retrievedAt": "2026-12-03T08:37:38.959Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
