@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T15:37:27.702Z",
+  "generatedAt": "2026-12-05T16:03:35.407Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/05",
-    "through": "2026/12/04",
+    "from": "2026/09/06",
+    "through": "2026/12/05",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,194 +11,196 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43134078",
-      "title": "Validation and clinical application of an LC-MS/MS method for quantifying DF-003, a selective alpha-protein kinase 1 inhibitor, in human plasma.",
-      "journal": "Bioanalysis",
-      "publicationDate": "2026 Dec 4",
+      "id": "43140378",
+      "title": "How can online dashboards aid clinicians in reducing inappropriate direct oral anticoagulant dosing to reduce thromboembolic risks?",
+      "journal": "Expert review of hematology",
+      "publicationDate": "2026 Dec 5",
       "authors": [
-        "Geng S",
-        "Liu H",
-        "Xu L"
+        "Barnes GD",
+        "Allen A",
+        "Lanham MSM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43134078/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140378/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133974",
-      "title": "Representative Constituents in Ginkgo Ketoester Tablets: Pharmacokinetics, Relative Bioavailability, and Tissue Distribution Differences Between Normal and APP/PS1 Mice.",
-      "journal": "Journal of separation science",
+      "id": "43140364",
+      "title": "A Pharmacist's Perspective on Acetaminophen Use in Pregnancy and Risk of Neurodevelopmental Disorders: A Joint Opinion of the Pediatrics and Women's Health Practice and Research Networks of the American College of Clinical Pharmacy.",
+      "journal": "Journal of the American College of Clinical Pharmacy : JACCP",
       "publicationDate": "2026 Dec",
       "authors": [
-        "Zhao X",
-        "Hua J",
-        "Jiang M"
+        "Hovey SW",
+        "Brandon H",
+        "Hall BA"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133974/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140364/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133958",
-      "title": "Real-world population pharmacokinetics and exposure-response analyses of upadacitinib across immune-mediated inflammatory diseases.",
-      "journal": "British journal of clinical pharmacology",
-      "publicationDate": "2026 Dec 3",
+      "id": "43140243",
+      "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.",
+      "journal": "ACS synthetic biology",
+      "publicationDate": "2026 Dec 5",
       "authors": [
-        "Tachet J",
-        "Juillerat P",
-        "Dumusc A"
+        "Marquez-Gomez PL",
+        "Patel A",
+        "Damiano SR"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133958/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133818",
-      "title": "A hospital pharmacist-led perioperative programme for antithrombotic management, pain control and medication safety in surgical patients: A prospective observational study.",
-      "journal": "British journal of clinical pharmacology",
-      "publicationDate": "2026 Dec 3",
+      "id": "43140136",
+      "title": "The management of infants ≥ 35 weeks' gestation at risk for early-onset sepsis: an Italian survey.",
+      "journal": "Italian journal of pediatrics",
+      "publicationDate": "2026 Sep 14",
       "authors": [
-        "Del Pilar Montero Anton M",
-        "Sánchez AR",
-        "Manzorro AG"
+        "Miselli F",
+        "Tzialla C",
+        "De Novellis M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133818/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140136/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133766",
-      "title": "Epimedii Folium flavonoids: chemical diversity, pharmacological evidence, safety, and translational challenges.",
-      "journal": "Natural product research",
-      "publicationDate": "2026 Dec 3",
+      "id": "43140084",
+      "title": "Microbiological profile, antimicrobial resistance, and factors associated with ulcer severity in diabetic foot infections: a multicentre cross-sectional study from Khyber Pakhtunkhwa, Pakistan.",
+      "journal": "BMC infectious diseases",
+      "publicationDate": "2026 Sep 14",
       "authors": [
-        "Liu X",
-        "Qiu C",
-        "Wang J"
+        "Atif E",
+        "Ahmad A",
+        "Ullah R"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133766/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140084/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133759",
-      "title": "Sodium Tanshinone IIA Sulfonate Alleviates Osteoarthritis in Mice and Reduces p38 and JNK Phosphorylation and NLRP3 Protein Levels in Chondrocytes.",
-      "journal": "Phytotherapy research : PTR",
-      "publicationDate": "2026 Dec 3",
+      "id": "43140065",
+      "title": "Pathogen trajectory and prognosis of co-infection and secondary infection in hospitalized COVID-19 patients.",
+      "journal": "BMC infectious diseases",
+      "publicationDate": "2026 Sep 14",
       "authors": [
-        "Fan L",
-        "Xuan J",
-        "Gao J"
+        "Wang X",
+        "Yu J",
+        "Zhang K"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133759/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140065/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133718",
-      "title": "Alnustone Ameliorates Hepatic Fibrosis Through Inhibition of Hepatic Stellate Cell Activation by Targeting Peroxisome Proliferator Activated Receptor α.",
-      "journal": "Phytotherapy research : PTR",
-      "publicationDate": "2026 Dec 3",
+      "id": "43140030",
+      "title": "Evaluation of Intranasal Drug Delivery Systems for Antidepressants: In Vitro, Ex Vivo, In Vivo, In Silico and Beyond.",
+      "journal": "AAPS PharmSciTech",
+      "publicationDate": "2026 Dec 4",
       "authors": [
-        "Xiong Y",
-        "Deng H",
-        "Mao X"
+        "Makwana SV",
+        "Dave DJ",
+        "Lalwani AN"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133718/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140030/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133632",
-      "title": "Alpha-Gal Syndrome and Monoclonal Antibody Therapy: Implications for Australian and New Zealand Dermatologists.",
-      "journal": "The Australasian journal of dermatology",
-      "publicationDate": "2026 Dec 3",
+      "id": "43140012",
+      "title": "Why do Antiseizure Medications Differ in Clinical Efficacy in Patients with Focal Epilepsy?",
+      "journal": "CNS drugs",
+      "publicationDate": "2026 Dec 4",
       "authors": [
-        "Rademaker M"
+        "Löscher W",
+        "Klein P",
+        "French JA"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133632/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140012/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133589",
-      "title": "TRKG: Two-Stage LLM Retrieval and Reinforcement Reranking for Biomedical Knowledge Graph Completion.",
-      "journal": "Bioinformatics (Oxford, England)",
-      "publicationDate": "2026 Dec 3",
+      "id": "43139999",
+      "title": "Effect of Hepatic or Renal Impairment on the Pharmacokinetics of Laroprovstat, a Small Molecule, Oral PCSK9 Inhibitor.",
+      "journal": "European journal of drug metabolism and pharmacokinetics",
+      "publicationDate": "2026 Dec 4",
       "authors": [
-        "Li L",
-        "Jin Z",
-        "Jin D"
+        "Barbour AM",
+        "Vega RB",
+        "Karsanji D"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133589/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139999/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133528",
-      "title": "MK-ensemble: fragment-based multi-kernel ensemble for interpretable structure-activity relationship modeling of steroidal saponins.",
-      "journal": "Journal of cheminformatics",
-      "publicationDate": "2026 Aug 5",
+      "id": "43139976",
+      "title": "Predicting [(225)Ac]Ac-PSMA-CY313 and decay progeny dosimetry using a population pharmacokinetic framework informed by [(64)Cu]Cu-PSMA-CY313 PET/CT.",
+      "journal": "European journal of nuclear medicine and molecular imaging",
+      "publicationDate": "2026 Dec 5",
       "authors": [
-        "Lv G",
-        "Xia Y",
-        "Liu H"
+        "Liu Y",
+        "Liu H",
+        "Zhan Y"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133528/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139976/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133470",
-      "title": "Determinants of adverse drug reaction reporting for antimalarial medicines: a mixed-methods study among healthcare workers in ogun State Southwest Nigeria.",
-      "journal": "BMC health services research",
-      "publicationDate": "2026 Sep 13",
+      "id": "43139946",
+      "title": "CSF-tissue discordance of sotorasib exposure in resected KRAS G12C NSCLC brain metastases.",
+      "journal": "Cancer chemotherapy and pharmacology",
+      "publicationDate": "2026 Dec 5",
       "authors": [
-        "Ifijeh F",
-        "Ejiyere H",
-        "Babarinde T"
+        "Moss NS",
+        "Arbour KC",
+        "Adiraju S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133470/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139946/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     },
     {
-      "id": "43133411",
-      "title": "NephroTox AI: an explainable machine learning framework with uncertainty quantification for drug-induced nephrotoxicity prediction.",
-      "journal": "Journal of cheminformatics",
-      "publicationDate": "2026 Oct 5",
+      "id": "43139911",
+      "title": "Comparative pharmacokinetics of itopride orally disintegrating tablets and conventional tablets: in vivo evaluation and PBPK-based translational assessment.",
+      "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+      "publicationDate": "2026 Dec 5",
       "authors": [
-        "Liu J",
-        "Guo J",
-        "Tong HHY"
+        "Khan A",
+        "Iqbal Z",
+        "Nazir S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133411/",
-      "retrievedAt": "2026-12-04T15:37:27.702Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139911/",
+      "retrievedAt": "2026-12-05T16:03:35.407Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
