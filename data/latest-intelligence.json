@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T16:03:35.407Z",
+  "generatedAt": "2026-12-06T16:05:37.337Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/06",
-    "through": "2026/12/05",
+    "from": "2026/09/07",
+    "through": "2026/12/06",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,196 +11,191 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43140378",
-      "title": "How can online dashboards aid clinicians in reducing inappropriate direct oral anticoagulant dosing to reduce thromboembolic risks?",
-      "journal": "Expert review of hematology",
-      "publicationDate": "2026 Dec 5",
+      "id": "43144205",
+      "title": "Methotrexate and the lung: a narrative review.",
+      "journal": "Rheumatology advances in practice",
+      "publicationDate": "2026",
       "authors": [
-        "Barnes GD",
-        "Allen A",
-        "Lanham MSM"
+        "Garton M",
+        "Kelly C",
+        "Gibbons MA"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140378/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144205/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
     },
     {
-      "id": "43140364",
-      "title": "A Pharmacist's Perspective on Acetaminophen Use in Pregnancy and Risk of Neurodevelopmental Disorders: A Joint Opinion of the Pediatrics and Women's Health Practice and Research Networks of the American College of Clinical Pharmacy.",
-      "journal": "Journal of the American College of Clinical Pharmacy : JACCP",
+      "id": "43144191",
+      "title": "Characterization and Efficacy Studies of Paclitaxel-Loaded Liquid Crystal Nanocarriers for Ovarian Cancer.",
+      "journal": "International journal of nanomedicine",
+      "publicationDate": "2026",
+      "authors": [
+        "Mancuso A",
+        "Tarsitano M",
+        "Barone A"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144191/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
+    },
+    {
+      "id": "43144177",
+      "title": "Pharmacists' Self-Reported Medication Adherence Support Practices in Kuwait: A Cross-Sectional Study.",
+      "journal": "Patient preference and adherence",
+      "publicationDate": "2026",
+      "authors": [
+        "Jeragh-Alhaddad F",
+        "AlFajri SM"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144177/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
+    },
+    {
+      "id": "43144175",
+      "title": "Economic Outcomes of Pharmaceutical Treatment Strategies for Managing Hypertriglyceridemia Among Statin-Treated Patients with Employer-Sponsored Health Plans: A Retrospective Cohort Study.",
+      "journal": "ClinicoEconomics and outcomes research : CEOR",
+      "publicationDate": "2026",
+      "authors": [
+        "Kim M",
+        "Sarker J",
+        "Munger M"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144175/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
+    },
+    {
+      "id": "43144155",
+      "title": "Berberine and Berberrubine as a Dynamic Parent-Metabolite System: Renal Exposure, Efficacy and Toxicity-A Narrative Review and a Testable Compositional Hypothesis.",
+      "journal": "Drug design, development and therapy",
+      "publicationDate": "2026",
+      "authors": [
+        "Zhang F",
+        "Zhang S",
+        "Xu G"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144155/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
+    },
+    {
+      "id": "43144075",
+      "title": "Knee Care for Arthritis through Pharmacy Service (KneeCAPS) versus active control for knee osteoarthritis in Aotearoa New Zealand: a pragmatic community-based randomised controlled effectiveness trial.",
+      "journal": "The Lancet regional health. Western Pacific",
+      "publicationDate": "2026 Nov",
+      "authors": [
+        "Darlow B",
+        "Brown M",
+        "Keenan R"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144075/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
+    },
+    {
+      "id": "43144047",
+      "title": "A Case of Perceived Allergy to Excipient Dye in Levothyroxine.",
+      "journal": "AACE endocrinology and diabetes",
+      "publicationDate": "2026 Nov-Dec",
+      "authors": [
+        "Hennessey JV"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144047/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
+    },
+    {
+      "id": "43144004",
+      "title": "Massive Noradrenaline Intravenous Bolus: Successful ICU Management of an Accidental Wrong-Drug Administration: A Case Report, Buea Regional Hospital.",
+      "journal": "Clinical case reports",
       "publicationDate": "2026 Dec",
       "authors": [
-        "Hovey SW",
-        "Brandon H",
-        "Hall BA"
+        "Tchuisseu Ngapjang CD",
+        "Siysi VV",
+        "Berinyuy Nyudzefon E"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140364/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144004/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
     },
     {
-      "id": "43140243",
-      "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.",
-      "journal": "ACS synthetic biology",
-      "publicationDate": "2026 Dec 5",
+      "id": "43143905",
+      "title": "Living Between Transfusions: A Patient and Caregiver Perspective on Thalassemia Care in Indonesia.",
+      "journal": "Journal of patient experience",
+      "publicationDate": "2026",
       "authors": [
-        "Marquez-Gomez PL",
-        "Patel A",
-        "Damiano SR"
+        "Rujito L",
+        "Faiza D"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143905/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
     },
     {
-      "id": "43140136",
-      "title": "The management of infants ≥ 35 weeks' gestation at risk for early-onset sepsis: an Italian survey.",
-      "journal": "Italian journal of pediatrics",
-      "publicationDate": "2026 Sep 14",
+      "id": "43143881",
+      "title": "The Trust Inversion: Why Patients Are Embracing AI Alongside Their Doctors.",
+      "journal": "Journal of patient experience",
+      "publicationDate": "2026",
       "authors": [
-        "Miselli F",
-        "Tzialla C",
-        "De Novellis M"
+        "Mate KS",
+        "Sheridan S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140136/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143881/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
     },
     {
-      "id": "43140084",
-      "title": "Microbiological profile, antimicrobial resistance, and factors associated with ulcer severity in diabetic foot infections: a multicentre cross-sectional study from Khyber Pakhtunkhwa, Pakistan.",
-      "journal": "BMC infectious diseases",
-      "publicationDate": "2026 Sep 14",
-      "authors": [
-        "Atif E",
-        "Ahmad A",
-        "Ullah R"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140084/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
-    },
-    {
-      "id": "43140065",
-      "title": "Pathogen trajectory and prognosis of co-infection and secondary infection in hospitalized COVID-19 patients.",
-      "journal": "BMC infectious diseases",
-      "publicationDate": "2026 Sep 14",
-      "authors": [
-        "Wang X",
-        "Yu J",
-        "Zhang K"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140065/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
-    },
-    {
-      "id": "43140030",
-      "title": "Evaluation of Intranasal Drug Delivery Systems for Antidepressants: In Vitro, Ex Vivo, In Vivo, In Silico and Beyond.",
-      "journal": "AAPS PharmSciTech",
+      "id": "43143748",
+      "title": "Community Pharmacy-Based Loneliness Screening and Referral Among Older Adults.",
+      "journal": "American journal of lifestyle medicine",
       "publicationDate": "2026 Dec 4",
       "authors": [
-        "Makwana SV",
-        "Dave DJ",
-        "Lalwani AN"
+        "Letizia M",
+        "Kerrigan K",
+        "Lechmaier M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140030/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143748/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
     },
     {
-      "id": "43140012",
-      "title": "Why do Antiseizure Medications Differ in Clinical Efficacy in Patients with Focal Epilepsy?",
-      "journal": "CNS drugs",
-      "publicationDate": "2026 Dec 4",
+      "id": "43143606",
+      "title": "Improving the safety of anticoagulant use in patients with cardiovascular events in Al Baha region: a cross-sectional multicenter study.",
+      "journal": "Annals of Saudi medicine",
+      "publicationDate": "2026 Nov-Dec",
       "authors": [
-        "Löscher W",
-        "Klein P",
-        "French JA"
+        "Alghamdi BM",
+        "Alzahrani AA",
+        "Alghamdi RM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140012/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
-    },
-    {
-      "id": "43139999",
-      "title": "Effect of Hepatic or Renal Impairment on the Pharmacokinetics of Laroprovstat, a Small Molecule, Oral PCSK9 Inhibitor.",
-      "journal": "European journal of drug metabolism and pharmacokinetics",
-      "publicationDate": "2026 Dec 4",
-      "authors": [
-        "Barbour AM",
-        "Vega RB",
-        "Karsanji D"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139999/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
-    },
-    {
-      "id": "43139976",
-      "title": "Predicting [(225)Ac]Ac-PSMA-CY313 and decay progeny dosimetry using a population pharmacokinetic framework informed by [(64)Cu]Cu-PSMA-CY313 PET/CT.",
-      "journal": "European journal of nuclear medicine and molecular imaging",
-      "publicationDate": "2026 Dec 5",
-      "authors": [
-        "Liu Y",
-        "Liu H",
-        "Zhan Y"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139976/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
-    },
-    {
-      "id": "43139946",
-      "title": "CSF-tissue discordance of sotorasib exposure in resected KRAS G12C NSCLC brain metastases.",
-      "journal": "Cancer chemotherapy and pharmacology",
-      "publicationDate": "2026 Dec 5",
-      "authors": [
-        "Moss NS",
-        "Arbour KC",
-        "Adiraju S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139946/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
-    },
-    {
-      "id": "43139911",
-      "title": "Comparative pharmacokinetics of itopride orally disintegrating tablets and conventional tablets: in vivo evaluation and PBPK-based translational assessment.",
-      "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
-      "publicationDate": "2026 Dec 5",
-      "authors": [
-        "Khan A",
-        "Iqbal Z",
-        "Nazir S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43139911/",
-      "retrievedAt": "2026-12-05T16:03:35.407Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143606/",
+      "retrievedAt": "2026-12-06T16:05:37.337Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
