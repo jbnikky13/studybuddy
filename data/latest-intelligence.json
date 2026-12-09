@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T19:15:27.965Z",
+  "generatedAt": "2026-12-09T21:58:10.350Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/09",
-    "through": "2026/12/08",
+    "from": "2026/09/10",
+    "through": "2026/12/09",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,195 +11,194 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43152824",
-      "title": "PDMP-Recorded Naloxone Dispensing Declined and Out-of-Pocket Payment Share Increased After Over-the-Counter Availability in Rhode Island.",
-      "journal": "Journal of studies on alcohol and drugs",
-      "publicationDate": "2026 Dec 8",
+      "id": "43158643",
+      "title": "Development of a 540 multi-residue pesticide analytical method using LC-MS/MS and GC-MS/MS and its application to residue monitoring of agricultural commodities.",
+      "journal": "Food additives & contaminants. Part A, Chemistry, analysis, control, exposure & risk assessment",
+      "publicationDate": "2026 Dec 9",
       "authors": [
-        "Jacobson A",
-        "Mello TJ",
-        "Checorski D"
+        "Jeong MJ",
+        "Gwak HM",
+        "Ahn SE"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152824/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158643/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
     },
     {
-      "id": "43152820",
-      "title": "NF-κB-Centered Signaling Networks in Diabetic Retinopathy: Neurovascular Unit Dysfunction and Multitarget Modulation by Traditional Chinese Medicine.",
-      "journal": "Pharmacology",
-      "publicationDate": "2026 Dec 8",
-      "authors": [
-        "Zong B",
-        "Wang J",
-        "Liu Y"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152820/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
-    },
-    {
-      "id": "43152758",
-      "title": "Using a Delphi method to refine an emergency contraception decision-making tool.",
-      "journal": "The European journal of contraception & reproductive health care : the official journal of the European Society of Contraception",
-      "publicationDate": "2026 Dec 8",
-      "authors": [
-        "Nona RA",
-        "Ray RA",
-        "Taylor SM"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152758/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
-    },
-    {
-      "id": "43152716",
-      "title": "PreSCRIBE SAFER: an inclusive prescribing approach for pressure injury management in community nursing.",
-      "journal": "British journal of community nursing",
+      "id": "43158627",
+      "title": "From Cyclosporine to PROTACs: A Conceptual Framework for Oral Beyond-Rule-of-Five Drug Design.",
+      "journal": "Archiv der Pharmazie",
       "publicationDate": "2026 Dec",
       "authors": [
-        "Gould J",
-        "Bosung NB",
-        "Sorice V"
+        "Abd El-Lateef HM",
+        "Hawas SS",
+        "Khatib AOA"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152716/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158627/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
     },
     {
-      "id": "43152665",
-      "title": "Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers.",
-      "journal": "Brain : a journal of neurology",
+      "id": "43158396",
+      "title": "Switching from octreotide LAR to lanreotide Autogel in acromegaly: real-world clinical outcomes and budget impact in a public healthcare system.",
+      "journal": "Archives of endocrinology and metabolism",
+      "publicationDate": "2026 Dec 9",
+      "authors": [
+        "Washington RDRB",
+        "D'Angeles ACR",
+        "Campagnaro M"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158396/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
+    },
+    {
+      "id": "43158368",
+      "title": "Pharmacists as diagnostic stewardship partners: clinician preferences for collaborative, workflow-integrated interventions.",
+      "journal": "Infection control and hospital epidemiology",
+      "publicationDate": "2026 Dec 9",
+      "authors": [
+        "Claeys KC",
+        "O'Hara NN",
+        "Pulia MS"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158368/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
+    },
+    {
+      "id": "43158333",
+      "title": "Proceedings of the French Society of Parasitology Congress and 5(th) Franco-Maghreb Conference on Parasitology and Mycology, Marseille, France, 28-30 April 2026.",
+      "journal": "Parasite (Paris, France)",
+      "publicationDate": "2026",
+      "authors": [
+        "Cassagne C",
+        "Hutter S",
+        "L'Ollivier C"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158333/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
+    },
+    {
+      "id": "43158314",
+      "title": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing.",
+      "journal": "JAMA network open",
+      "publicationDate": "2026 Dec 1",
+      "authors": [
+        "Phongpreecha T",
+        "Vikram C",
+        "Khor R"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158314/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
+    },
+    {
+      "id": "43158099",
+      "title": "Understanding the use of guiding information sources for emesis, Pneumocystis pneumonia prophylaxis, and tumour lysis syndrome in paediatric oncology: A qualitative study on the experiences of prescribers in Scotland.",
+      "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+      "publicationDate": "2026 Dec 9",
+      "authors": [
+        "Alkhlaifat R",
+        "Alshammari H",
+        "Weir NM"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158099/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
+    },
+    {
+      "id": "43157969",
+      "title": "Moxifloxacin Coadministration Significantly Increases Linezolid Exposure During Treatment of a Prosthetic Joint Infection: A Grand Round Case Study.",
+      "journal": "Therapeutic drug monitoring",
       "publicationDate": "2026 Dec 8",
       "authors": [
-        "Attarian S",
-        "Bernard E",
-        "Corcia P"
+        "Marriott DJE",
+        "Reuter SE",
+        "Lau C"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152665/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157969/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
     },
     {
-      "id": "43152533",
-      "title": "Network Pharmacology and Transcriptomics Reveal the Mechanism of Jiruhen-Agaru-8 Against Myocardial Ischemia-Reperfusion Injury.",
-      "journal": "Chemistry & biodiversity",
-      "publicationDate": "2026 Dec",
+      "id": "43157930",
+      "title": "Oliguria meeting the diagnostic criterion for acute kidney injury can be expected during uncomplicated elective surgery: a volume kinetic simulation study.",
+      "journal": "Anaesthesiology intensive therapy",
+      "publicationDate": "2026 Dec 3",
       "authors": [
-        "Na L",
-        "Mu X",
-        "Wang J"
+        "Hahn RG"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152533/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157930/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
     },
     {
-      "id": "43152509",
-      "title": "Phytochemicals and Bioactivities of Retama raetam (Forssk.) Webb and Berthel.: Bridging Traditional Knowledge to Pharmacological Evidence.",
-      "journal": "Chemistry & biodiversity",
-      "publicationDate": "2026 Dec",
+      "id": "43157771",
+      "title": "The Role of Pharmacists in the Periprocedural Management of Anticoagulation: A Scoping Review.",
+      "journal": "The Canadian journal of hospital pharmacy",
+      "publicationDate": "2026",
       "authors": [
-        "Amtaghri S",
-        "Matsabisa MG"
+        "Okpalaora CS",
+        "Young SW",
+        "Costa YS"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152509/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157771/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
     },
     {
-      "id": "43152502",
-      "title": "Real-world systemic antibiotic prescribing patterns in hidradenitis suppurativa: a multicentre international observational study.",
-      "journal": "Dermatology (Basel, Switzerland)",
-      "publicationDate": "2026 Nov 5",
+      "id": "43157710",
+      "title": "The Power of the Patient's Voice in Shaping Pharmacy Residency Training.",
+      "journal": "The Canadian journal of hospital pharmacy",
+      "publicationDate": "2026",
       "authors": [
-        "Rosi E",
-        "Silvi G",
-        "Di Cesare A"
+        "Giovanatti C",
+        "Elsie-McKendrick A",
+        "Vij S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152502/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157710/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
     },
     {
-      "id": "43152442",
-      "title": "Sequencing Foundational Pharmacology Before the Biomedical Sciences: A Dental Education Innovation.",
-      "journal": "Journal of dental education",
-      "publicationDate": "2026 Dec 8",
+      "id": "43157695",
+      "title": "Experiences Collaborating with Pharmacists in Team-Based Primary Care in British Columbia: A Survey of Interprofessional Team Members.",
+      "journal": "The Canadian journal of hospital pharmacy",
+      "publicationDate": "2026",
       "authors": [
-        "Papineau SD",
-        "Cameron BA",
-        "Slayback-Barry DL"
+        "Zed PJ",
+        "Nemir A",
+        "Loewen PS"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152442/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
-    },
-    {
-      "id": "43152327",
-      "title": "Liraglutide in contemporary UK GLP-1 receptor agonist practice: a multidisciplinary expert perspective on switching, safe transition, maintenance monitoring, and the pharmacist's role.",
-      "journal": "Expert review of endocrinology & metabolism",
-      "publicationDate": "2026 Dec 8",
-      "authors": [
-        "Hanif W",
-        "Khunti K",
-        "Evans M"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152327/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
-    },
-    {
-      "id": "43152218",
-      "title": "Population Pharmacokinetic Modeling for Dinutuximab Beta in Pediatric Neuroblastoma Patients.",
-      "journal": "Clinical and translational science",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Lode HN",
-        "Santulli AR",
-        "Van Wart S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152218/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
-    },
-    {
-      "id": "43152195",
-      "title": "AI/ML-Enabled Human Pharmacokinetic Prediction for Small Molecules: Evidence Landscape and Hybrid PBPK Integration.",
-      "journal": "CPT: pharmacometrics & systems pharmacology",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Cai L",
-        "Wang J",
-        "Xie L"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152195/",
-      "retrievedAt": "2026-12-08T19:15:27.965Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157695/",
+      "retrievedAt": "2026-12-09T21:58:10.350Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
