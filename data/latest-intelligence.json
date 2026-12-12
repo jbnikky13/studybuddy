@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:05:17.699Z",
+  "generatedAt": "2026-12-12T22:53:04.695Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
     "from": "2026/09/13",
@@ -11,192 +11,195 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43171439",
-      "title": "Safe prescribing in cirrhosis: Practical considerations for commonly used medications.",
-      "journal": "Hepatology (Baltimore, Md.)",
-      "publicationDate": "2026 Dec 11",
+      "id": "43177962",
+      "title": "Disparities in Healthcare Services and Gender-Affirming Hormone Therapy Among Chinese Transgender Men by Age, Education, Economy, and Region.",
+      "journal": "Transgender health",
+      "publicationDate": "2026 Mar 17",
       "authors": [
-        "deLemos AS",
-        "Devarbhavi H",
-        "Ghabril M"
+        "He J",
+        "Li J",
+        "Liu X"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171439/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177962/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171422",
-      "title": "Strategic Deuteration of APIs for Modulation of Phase-I Metabolism.",
-      "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
-      "publicationDate": "2026 Dec 11",
-      "authors": [
-        "Nakashe S",
-        "Joshi N",
-        "Mondal S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171422/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
-    },
-    {
-      "id": "43171362",
-      "title": "Portrayal and viewer-expressed perceptions of selective serotonin reuptake inhibitor antidepressants in TikTok video content: A Reflexive Thematic Analysis.",
-      "journal": "PloS one",
+      "id": "43177912",
+      "title": "Pulmonary safety and clinical outcomes of inhaled colistin after lung transplantation: a retrospective cohort study.",
+      "journal": "Transplant international : official journal of the European Society for Organ Transplantation",
       "publicationDate": "2026",
       "authors": [
-        "Micks M",
-        "Kellar J",
-        "Abi-Jaoude E"
+        "Mora-Cuesta VM",
+        "Sánchez-Fernández B",
+        "Iturbe-Fernández D"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171362/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177912/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171357",
-      "title": "Clinical and Molecular Characterization of Multidrug-resistant Organisms in a Tertiary Care Hospital: A Prospective Observational Study.",
-      "journal": "Annals of African medicine",
-      "publicationDate": "2026 Dec 11",
+      "id": "43177899",
+      "title": "Kv7.2 is the principal M-type K(+) channel subunit modulating sensory neuron excitability and nociceptive behavior in rats.",
+      "journal": "Pain reports",
+      "publicationDate": "2027 Feb",
       "authors": [
-        "Patel AC",
-        "Remya PA",
-        "Chandrasekhar J"
+        "Jones F",
+        "Shah S",
+        "Milne SW"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171357/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177899/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171251",
-      "title": "Targeted therapies for PI3K/AKT/mTOR pathway disorders.",
-      "journal": "Hematology. American Society of Hematology. Education Program",
-      "publicationDate": "2026 Dec 11",
+      "id": "43177802",
+      "title": "Artificial Intelligence and Machine Learning in Drug Discovery and Development: Is Imperfect AI Better than an Animal Model?",
+      "journal": "International journal of toxicology",
+      "publicationDate": "2026 Dec 12",
       "authors": [
-        "Canaud G"
+        "Behl M",
+        "Auerbach SS",
+        "Hosseini-Gerami L"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171251/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177802/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171224",
-      "title": "Update on the management of intermediate-risk pulmonary embolism.",
-      "journal": "Hematology. American Society of Hematology. Education Program",
-      "publicationDate": "2026 Dec 11",
+      "id": "43177624",
+      "title": "Wumei Sangyu Extract Ameliorates Glucose-Lipid Metabolic Dysfunction and Insulin Resistance in Type 2 Diabetes.",
+      "journal": "Foods (Basel, Switzerland)",
+      "publicationDate": "2026 Dec 1",
       "authors": [
-        "Scherer KL",
-        "Sista AK"
+        "Wang S",
+        "Wang M",
+        "Huang N"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171224/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43177624/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171220",
-      "title": "Treating chronic myeloid leukemia during pregnancy.",
-      "journal": "Hematology. American Society of Hematology. Education Program",
-      "publicationDate": "2026 Dec 11",
+      "id": "43176926",
+      "title": "A Comprehensive Review of Radix Rehmanniae (Rehmannia glutinosa): Botany, Traditional Uses, Processing Technology, Phytochemistry, Pharmacology, and Metabolomics.",
+      "journal": "Molecules (Basel, Switzerland)",
+      "publicationDate": "2026 Dec 6",
       "authors": [
-        "Abruzzese E",
-        "Del Principe MI"
+        "Wang W",
+        "Wang C",
+        "Wang A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171220/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176926/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171169",
-      "title": "From static prediction to dynamic consensus: binding pocket detection across protein molecular dynamics ensembles.",
-      "journal": "Briefings in bioinformatics",
-      "publicationDate": "2026 Nov 2",
+      "id": "43176886",
+      "title": "From Excavatolide B to Orally Active STING Inhibitors: Marine Diterpenoid Chemistry and Therapeutic Opportunities in Inflammatory Bowel Disease.",
+      "journal": "Molecules (Basel, Switzerland)",
+      "publicationDate": "2026 Dec 4",
       "authors": [
-        "Marigliani G",
-        "Petrizzelli F",
-        "Mangoni M"
+        "Limijadi EKS",
+        "Prasetyo SA",
+        "Permatasari HK"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171169/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176886/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171157",
-      "title": "Market Availability of Steroid-Containing Topical Combination Formulations in Pondicherry: A Cross-Sectional Pharmacy-Based Survey.",
-      "journal": "Indian dermatology online journal",
-      "publicationDate": "2026 Dec 11",
+      "id": "43176864",
+      "title": "Stimuli-Responsive Antimicrobial Peptide Systems: Microenvironment-Adaptive Activation Strategies and Antibacterial Applications.",
+      "journal": "Molecules (Basel, Switzerland)",
+      "publicationDate": "2026 Dec 3",
       "authors": [
-        "Tharani M",
-        "Palaniappan V",
-        "Baskar Murthy A"
+        "Cheng X",
+        "Zhang J",
+        "Huang J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171157/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176864/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171137",
-      "title": "Corosolic Acid Directly Targets MEK1/2 to Induce Apoptosis and Cell Cycle Arrest via Down-Regulating the IL-6/STAT3 Pathway in Nonsmall Cell Lung Cancer.",
-      "journal": "Journal of agricultural and food chemistry",
-      "publicationDate": "2026 Dec 11",
+      "id": "43176754",
+      "title": "Phenolamides: Connecting Plant Metabolism, Pollinator Ecology, Food Systems and Human Nutrition.",
+      "journal": "Molecules (Basel, Switzerland)",
+      "publicationDate": "2026 Nov 26",
       "authors": [
-        "Qian M",
-        "Guo W",
-        "You S"
+        "Matarazzo C",
+        "Cozzolino R",
+        "Wolfender JL"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171137/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176754/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171055",
-      "title": "The Importance of Drug Safety Surveillance in Changing Treatment Landscapes: SGLT2 Inhibitors in Type 2 Diabetes Mellitus.",
-      "journal": "Drug safety",
-      "publicationDate": "2026 Dec 11",
+      "id": "43176703",
+      "title": "Development and Validation of an HPLC-DAD Method for the Quantification of a Melatonin-Furanochalcone Hybrid and Its Application in a Pharmacokinetic Study in a Murine Model.",
+      "journal": "Molecules (Basel, Switzerland)",
+      "publicationDate": "2026 Nov 23",
       "authors": [
-        "Ryan DK",
-        "Ferner RE",
-        "Morgan T"
+        "Silva-Gutiérrez EDJ",
+        "Zapata JD",
+        "Yepes AF"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171055/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176703/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     },
     {
-      "id": "43171034",
-      "title": "Spondias tuberosa fruit peel hydroalcoholic extract attenuates renal structural damage, oxidative stress, and apoptosis in a rat model of type 1 diabetes.",
-      "journal": "Journal of molecular histology",
-      "publicationDate": "2026 Dec 11",
+      "id": "43176684",
+      "title": "Cardiovascular Pharmacology of Alpinia zerumbet: Preparation-Specific Evidence and Translational Challenges.",
+      "journal": "Molecules (Basel, Switzerland)",
+      "publicationDate": "2026 Nov 21",
       "authors": [
-        "Ferreira de Sena VN",
-        "Borges E Pires LA",
-        "Feitosa Vilar N"
+        "Zeng C",
+        "Chen L",
+        "Xie F"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171034/",
-      "retrievedAt": "2026-12-12T00:05:17.699Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176684/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
+    },
+    {
+      "id": "43176672",
+      "title": "Health Risks of Melatonin-Containing Food Supplements.",
+      "journal": "Molecules (Basel, Switzerland)",
+      "publicationDate": "2026 Nov 21",
+      "authors": [
+        "Nagl B",
+        "Trendelenburg V"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43176672/",
+      "retrievedAt": "2026-12-12T22:53:04.695Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
