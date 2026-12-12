@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T23:43:04.746Z",
+  "generatedAt": "2026-12-12T00:05:17.699Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/11",
-    "through": "2026/12/10",
+    "from": "2026/09/13",
+    "through": "2026/12/12",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,192 +11,192 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43165864",
-      "title": "Seeking Primary Care Without a Family Doctor in Canada: Mixed Methods Study of Reddit Discourse in 2021-2025.",
-      "journal": "JMIR infodemiology",
-      "publicationDate": "2026 Dec 10",
+      "id": "43171439",
+      "title": "Safe prescribing in cirrhosis: Practical considerations for commonly used medications.",
+      "journal": "Hepatology (Baltimore, Md.)",
+      "publicationDate": "2026 Dec 11",
       "authors": [
-        "Najafizada M",
-        "Zahiri AR",
-        "Power J"
+        "deLemos AS",
+        "Devarbhavi H",
+        "Ghabril M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165864/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171439/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     },
     {
-      "id": "43165826",
-      "title": "2025 Hematology/Oncology Pharmacy Association Best Practices for Implementation of a Clinical Oral Oncolytic Monitoring Program.",
-      "journal": "JCO oncology practice",
-      "publicationDate": "2026 Dec 10",
+      "id": "43171422",
+      "title": "Strategic Deuteration of APIs for Modulation of Phase-I Metabolism.",
+      "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
+      "publicationDate": "2026 Dec 11",
       "authors": [
-        "Mathur AD",
-        "Segal EM",
-        "Buege MJ"
+        "Nakashe S",
+        "Joshi N",
+        "Mondal S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165826/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171422/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     },
     {
-      "id": "43165813",
-      "title": "Sertraline-Induced Intracerebral Hemorrhage in a High-Risk Patient with Multiple Anticoagulant Medications: A Case Report.",
-      "journal": "South Dakota medicine : the journal of the South Dakota State Medical Association",
-      "publicationDate": "2026 Oct",
-      "authors": [
-        "Babcock C",
-        "Siefers K"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165813/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
-    },
-    {
-      "id": "43165748",
-      "title": "Contemporary pharmacological management of uterine fibroids in premenopausal women.",
-      "journal": "Expert opinion on pharmacotherapy",
-      "publicationDate": "2026 Dec 10",
-      "authors": [
-        "Cetin E",
-        "Soylu HM",
-        "Zarychta E"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165748/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
-    },
-    {
-      "id": "43165557",
-      "title": "Activation of KCNQ4 reveals a peripheral inhibitory mechanism for visceral pain.",
-      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-      "publicationDate": "2026 Dec 15",
-      "authors": [
-        "Wang L",
-        "Xu M",
-        "Ma D"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165557/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
-    },
-    {
-      "id": "43165492",
-      "title": "A potassium ion mediates drug binding in the central cavity of calcium-activated potassium channels.",
+      "id": "43171362",
+      "title": "Portrayal and viewer-expressed perceptions of selective serotonin reuptake inhibitor antidepressants in TikTok video content: A Reflexive Thematic Analysis.",
       "journal": "PloS one",
       "publicationDate": "2026",
       "authors": [
-        "Tikhonov DB",
-        "Zhorov BS"
+        "Micks M",
+        "Kellar J",
+        "Abi-Jaoude E"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165492/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171362/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     },
     {
-      "id": "43165443",
-      "title": "Antibiotic utilization before, during and after the COVID-19 pandemic in certain urban and rural healthcare districts, KwaZulu-Natal, South Africa: a population-based ATC/DDD analysis.",
-      "journal": "The International journal of pharmacy practice",
-      "publicationDate": "2026 Dec 10",
+      "id": "43171357",
+      "title": "Clinical and Molecular Characterization of Multidrug-resistant Organisms in a Tertiary Care Hospital: A Prospective Observational Study.",
+      "journal": "Annals of African medicine",
+      "publicationDate": "2026 Dec 11",
       "authors": [
-        "Dlungele AP",
-        "Mathibe LJ"
+        "Patel AC",
+        "Remya PA",
+        "Chandrasekhar J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165443/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171357/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     },
     {
-      "id": "43165438",
-      "title": "Patients' perceptions and experiences of community pharmacy-based vaccination services: a scoping review.",
-      "journal": "The International journal of pharmacy practice",
-      "publicationDate": "2026 Dec 10",
+      "id": "43171251",
+      "title": "Targeted therapies for PI3K/AKT/mTOR pathway disorders.",
+      "journal": "Hematology. American Society of Hematology. Education Program",
+      "publicationDate": "2026 Dec 11",
       "authors": [
-        "Boafo EA",
-        "Aryeetey C",
-        "Koduah A"
+        "Canaud G"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165438/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171251/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     },
     {
-      "id": "43165437",
-      "title": "Defining the minimum cardiology-specific knowledge and skills needed for advanced pharmacist practice: a consensus study using modified nominal group technique.",
-      "journal": "The International journal of pharmacy practice",
-      "publicationDate": "2026 Dec 10",
+      "id": "43171224",
+      "title": "Update on the management of intermediate-risk pulmonary embolism.",
+      "journal": "Hematology. American Society of Hematology. Education Program",
+      "publicationDate": "2026 Dec 11",
       "authors": [
-        "Davidson L",
-        "Cooper S",
-        "Shaw N"
+        "Scherer KL",
+        "Sista AK"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165437/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171224/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     },
     {
-      "id": "43165434",
-      "title": "Influence of gender and parental status on community pharmacists' counselling practices in perinatal and environmental health during the 'First 1,000 Days' in France.",
-      "journal": "The International journal of pharmacy practice",
-      "publicationDate": "2026 Dec 10",
+      "id": "43171220",
+      "title": "Treating chronic myeloid leukemia during pregnancy.",
+      "journal": "Hematology. American Society of Hematology. Education Program",
+      "publicationDate": "2026 Dec 11",
       "authors": [
-        "Parayre I",
-        "Sauvant-Rochat MP"
+        "Abruzzese E",
+        "Del Principe MI"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165434/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171220/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     },
     {
-      "id": "43165268",
-      "title": "Recent advances in the development of P2×7 receptor antagonists: a patent review (January 2015-August 2026).",
-      "journal": "Expert opinion on therapeutic patents",
-      "publicationDate": "2026 Dec 10",
+      "id": "43171169",
+      "title": "From static prediction to dynamic consensus: binding pocket detection across protein molecular dynamics ensembles.",
+      "journal": "Briefings in bioinformatics",
+      "publicationDate": "2026 Nov 2",
       "authors": [
-        "Chen P",
-        "Wang H",
-        "Zhang ZD"
+        "Marigliani G",
+        "Petrizzelli F",
+        "Mangoni M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165268/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171169/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     },
     {
-      "id": "43165129",
-      "title": "Pharmacokinetics of Tobramycin in Children and Adults with Cystic Fibrosis: Time to Move Towards Evidence-Based Dosing.",
-      "journal": "Clinical pharmacokinetics",
-      "publicationDate": "2026 Dec 10",
+      "id": "43171157",
+      "title": "Market Availability of Steroid-Containing Topical Combination Formulations in Pondicherry: A Cross-Sectional Pharmacy-Based Survey.",
+      "journal": "Indian dermatology online journal",
+      "publicationDate": "2026 Dec 11",
       "authors": [
-        "Hofstra DL",
-        "Elzinga FA",
-        "Rottier BL"
+        "Tharani M",
+        "Palaniappan V",
+        "Baskar Murthy A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165129/",
-      "retrievedAt": "2026-12-10T23:43:04.746Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171157/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
+    },
+    {
+      "id": "43171137",
+      "title": "Corosolic Acid Directly Targets MEK1/2 to Induce Apoptosis and Cell Cycle Arrest via Down-Regulating the IL-6/STAT3 Pathway in Nonsmall Cell Lung Cancer.",
+      "journal": "Journal of agricultural and food chemistry",
+      "publicationDate": "2026 Dec 11",
+      "authors": [
+        "Qian M",
+        "Guo W",
+        "You S"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171137/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
+    },
+    {
+      "id": "43171055",
+      "title": "The Importance of Drug Safety Surveillance in Changing Treatment Landscapes: SGLT2 Inhibitors in Type 2 Diabetes Mellitus.",
+      "journal": "Drug safety",
+      "publicationDate": "2026 Dec 11",
+      "authors": [
+        "Ryan DK",
+        "Ferner RE",
+        "Morgan T"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171055/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
+    },
+    {
+      "id": "43171034",
+      "title": "Spondias tuberosa fruit peel hydroalcoholic extract attenuates renal structural damage, oxidative stress, and apoptosis in a rat model of type 1 diabetes.",
+      "journal": "Journal of molecular histology",
+      "publicationDate": "2026 Dec 11",
+      "authors": [
+        "Ferreira de Sena VN",
+        "Borges E Pires LA",
+        "Feitosa Vilar N"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43171034/",
+      "retrievedAt": "2026-12-12T00:05:17.699Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
