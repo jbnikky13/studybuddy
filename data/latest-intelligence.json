@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T22:30:29.081Z",
+  "generatedAt": "2026-12-15T03:06:27.451Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/14",
-    "through": "2026/12/13",
+    "from": "2026/09/16",
+    "through": "2026/12/15",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,196 +11,196 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43180975",
-      "title": "Evaluation of carbapenemase production in biofilm-producing nosocomial uropathogenic clinical isolates of Pseudomonas aeruginosa.",
-      "journal": "Future microbiology",
+      "id": "43186238",
+      "title": "AI-Assisted Process for New Drug Inclusion in Hospital Formularies: Development and Validation Study.",
+      "journal": "JMIR medical informatics",
+      "publicationDate": "2026 Dec 14",
+      "authors": [
+        "Yang ZC",
+        "Wu A",
+        "Huang F"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186238/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
+    },
+    {
+      "id": "43186182",
+      "title": "Vitamin D in pediatric asthma: biomarker, modifier, or treatment?",
+      "journal": "Current opinion in allergy and clinical immunology",
+      "publicationDate": "2026 Dec 15",
+      "authors": [
+        "Fidalgo Dourado C",
+        "da Silva Alves C",
+        "Morais-Almeida M"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186182/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
+    },
+    {
+      "id": "43186047",
+      "title": "Antibiotic prescription patterns and factors associated with treatment outcomes among pediatric patients at a tertiary hospital in Ghana: A retrospective cohort study.",
+      "journal": "PloS one",
+      "publicationDate": "2026",
+      "authors": [
+        "Arhin SM",
+        "Abankwah-Yeboah E",
+        "Henneh IT"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186047/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
+    },
+    {
+      "id": "43185871",
+      "title": "Cross-database disproportionality analysis of ketoacidosis and acidosis reporting with selected PI3Kα, AKT, and mTOR inhibitors.",
+      "journal": "Acta clinica Belgica",
+      "publicationDate": "2026 Dec 14",
+      "authors": [
+        "Wang Z",
+        "Liu B",
+        "Wei C"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43185871/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
+    },
+    {
+      "id": "43185742",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publicationDate": "2026 Dec",
+      "authors": [
+        "van Laere K",
+        "Lodeweyckx T",
+        "Celen S"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43185742/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
+    },
+    {
+      "id": "43184998",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publicationDate": "2026 Dec",
+      "authors": [
+        "Wildsmith K",
+        "Horie K",
+        "Barthélemy NR"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184998/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
+    },
+    {
+      "id": "43184942",
+      "title": "Navigating FDA Regulatory Requirements and Technical Barriers for Stem Cell Therapeutics.",
+      "journal": "Tissue engineering and regenerative medicine",
+      "publicationDate": "2026 Dec 14",
+      "authors": [
+        "Jennings JR",
+        "Kim M",
+        "Kim SJ"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184942/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
+    },
+    {
+      "id": "43184747",
+      "title": "Longitudinal exposure-response modeling of tumor size and ctDNA dynamics in MET exon 14 positive non-small cell lung cancer during treatment with tepotinib.",
+      "journal": "Cancer chemotherapy and pharmacology",
+      "publicationDate": "2026 Dec 14",
+      "authors": [
+        "Terranova N",
+        "Krekels EHJ",
+        "Amato F"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184747/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
+    },
+    {
+      "id": "43184676",
+      "title": "Antimicrobial Susceptibility and Resistance Phenotypes of Acinetobacter baumannii Complex Isolates at a Tertiary Care Hospital in Coastal Andhra Pradesh.",
+      "journal": "Annals of African medicine",
       "publicationDate": "2026 Dec 13",
       "authors": [
-        "Abo-Alella D",
-        "Abdelmoniem W",
-        "Tantawy E"
+        "Acharya A",
+        "Sulakhe R",
+        "Rao DA"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180975/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184676/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
     },
     {
-      "id": "43180898",
-      "title": "Bupropion-Associated Hyponatremia: A Case Report and a Review of the Literature.",
-      "journal": "Cureus",
-      "publicationDate": "2026 Nov",
-      "authors": [
-        "Albarakati BA",
-        "Almwled AS",
-        "Alharthi AS"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180898/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
-    },
-    {
-      "id": "43180891",
-      "title": "Clinical Epidemiology, Antimicrobial Resistance, and Treatment Outcomes of Corynebacterium striatum Infections in a Tertiary Hospital in Southern China: A Retrospective Single Center Study.",
-      "journal": "Infection and drug resistance",
-      "publicationDate": "2026",
-      "authors": [
-        "Wang R",
-        "Yang X",
-        "Zhong J"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180891/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
-    },
-    {
-      "id": "43180865",
-      "title": "A Jun-Chen-Zuo-Shi-Inspired Network Pharmacology Framework for Interpreting Multimodal Analgesia and Reverse Screening TCM-Derived Ingredients After Gastrointestinal Cancer Surgery.",
-      "journal": "Journal of pain research",
-      "publicationDate": "2026",
-      "authors": [
-        "Li H",
-        "Wang G",
-        "Ge M"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180865/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
-    },
-    {
-      "id": "43180864",
-      "title": "Oliceridine and Tegileridine in Clinical Pain Treatment: Separating Therapeutic Window from Mechanistic Attribution - A Critical Narrative Review.",
-      "journal": "Journal of pain research",
-      "publicationDate": "2026",
-      "authors": [
-        "Zhang Y",
-        "Guo S",
-        "Wang L"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180864/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
-    },
-    {
-      "id": "43180857",
-      "title": "Bioinformatics Guided Prioritization and Preliminary Evaluation of Kaempferol with Osimertinib in Resistant H1975 Cells.",
-      "journal": "International journal of general medicine",
-      "publicationDate": "2026",
-      "authors": [
-        "Zhang H",
-        "Chi M",
-        "Jiang Y"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180857/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
-    },
-    {
-      "id": "43180855",
-      "title": "Species-Specific Escalation of Carbapenem Resistance and Persistently High Multidrug Resistance in Blood Culture Isolates: A Four-Year Analysis of 140,502 Antimicrobial Susceptibility Records from a Tertiary Hospital in Western China.",
-      "journal": "Infection and drug resistance",
-      "publicationDate": "2026",
-      "authors": [
-        "Luo Y",
-        "Yu Y",
-        "Guan M"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180855/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
-    },
-    {
-      "id": "43180846",
-      "title": "Comparison of cardiometabolic monitoring and side effect management before and after implementation of a pharmacist-led clozapine clinic.",
-      "journal": "The mental health clinician",
+      "id": "43184605",
+      "title": "Abstract Supplement: Biomarkers.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
       "publicationDate": "2026 Dec",
       "authors": [
-        "Gilbert J",
-        "Buttermore N",
-        "Boachie N"
+        "Arnold M",
+        "Krumsiek J",
+        "Batra R"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180846/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184605/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
     },
     {
-      "id": "43180729",
-      "title": "Population Pharmacokinetics and QTc Prolongation of Bedaquiline in Chinese Patients with Multidrug-Resistant Tuberculosis Using Sparse Sampling Data.",
-      "journal": "Drug design, development and therapy",
-      "publicationDate": "2026",
+      "id": "43183224",
+      "title": "Incidence of inflammatory bowel disease among biologic-treated inflammatory arthritis: A retrospective cohort study from two tertiary centers of a Saudi national health network.",
+      "journal": "Saudi journal of gastroenterology : official journal of the Saudi Gastroenterology Association",
+      "publicationDate": "2026 Dec 14",
       "authors": [
-        "Li J",
-        "Zhang R",
-        "Ma X"
+        "Fatani BM",
+        "Albeladi BF",
+        "Baghdadi SS"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180729/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43183224/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
     },
     {
-      "id": "43180715",
-      "title": "Carbapenem Resistance in Gram-Negative Bacteria: A Three-Year Clinical and Microbiological Analysis.",
-      "journal": "Pakistan journal of medical sciences",
-      "publicationDate": "2026 Dec",
+      "id": "43183143",
+      "title": "Molecular epidemiology of carbapenem-resistant Klebsiella pneumoniae with high-level resistance to eravacycline in Guangdong Province, China.",
+      "journal": "Microbiology spectrum",
+      "publicationDate": "2026 Dec 14",
       "authors": [
-        "Kaya G",
-        "Kilbas EPK",
-        "Solmaz S"
+        "Dai X",
+        "Tang S",
+        "Chen G"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180715/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
-    },
-    {
-      "id": "43180710",
-      "title": "Synthesis and Characterization of Rifampicin-Loaded Fe(3)O(4)@SiO(2)/GO-Alg as a Theranostic Nano-Delivery System for Tuberculosis Meningitis.",
-      "journal": "International journal of nanomedicine",
-      "publicationDate": "2026",
-      "authors": [
-        "Joni IM",
-        "Ruslami R",
-        "Panatarani C"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180710/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
-    },
-    {
-      "id": "43180708",
-      "title": "Health Benefits and Food Applications of Bioactive Constituents From Cuscutae Semen: A Scoping Review.",
-      "journal": "Food science & nutrition",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Peng MF",
-        "Yan PP",
-        "Zhang XF"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43180708/",
-      "retrievedAt": "2026-12-13T22:30:29.081Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43183143/",
+      "retrievedAt": "2026-12-15T03:06:27.451Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
