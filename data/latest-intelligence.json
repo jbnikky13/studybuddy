@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T03:06:27.451Z",
+  "generatedAt": "2026-12-16T02:45:27.172Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/16",
-    "through": "2026/12/15",
+    "from": "2026/09/17",
+    "through": "2026/12/16",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,196 +11,195 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43186238",
-      "title": "AI-Assisted Process for New Drug Inclusion in Hospital Formularies: Development and Validation Study.",
-      "journal": "JMIR medical informatics",
-      "publicationDate": "2026 Dec 14",
-      "authors": [
-        "Yang ZC",
-        "Wu A",
-        "Huang F"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186238/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
-    },
-    {
-      "id": "43186182",
-      "title": "Vitamin D in pediatric asthma: biomarker, modifier, or treatment?",
-      "journal": "Current opinion in allergy and clinical immunology",
+      "id": "43191739",
+      "title": "Reconstructive Surgery in Wartime: Challenges and Adaptations in Ukraine.",
+      "journal": "World journal of surgery",
       "publicationDate": "2026 Dec 15",
       "authors": [
-        "Fidalgo Dourado C",
-        "da Silva Alves C",
-        "Morais-Almeida M"
+        "Dzhemiliev A",
+        "Bielichenko S",
+        "Antoniv M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186182/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191739/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43186047",
-      "title": "Antibiotic prescription patterns and factors associated with treatment outcomes among pediatric patients at a tertiary hospital in Ghana: A retrospective cohort study.",
-      "journal": "PloS one",
-      "publicationDate": "2026",
-      "authors": [
-        "Arhin SM",
-        "Abankwah-Yeboah E",
-        "Henneh IT"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186047/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
-    },
-    {
-      "id": "43185871",
-      "title": "Cross-database disproportionality analysis of ketoacidosis and acidosis reporting with selected PI3Kα, AKT, and mTOR inhibitors.",
-      "journal": "Acta clinica Belgica",
+      "id": "43191646",
+      "title": "Fatal Cilostazol Reports in FAERS Are Disproportionately Sudden or Cardiac Deaths.",
+      "journal": "JACC. Heart failure",
       "publicationDate": "2026 Dec 14",
       "authors": [
-        "Wang Z",
-        "Liu B",
-        "Wei C"
+        "Shubietah A",
+        "Emara A",
+        "Al-Abdouh A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43185871/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191646/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43185742",
-      "title": "Abstract Supplement: Biomarkers.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "id": "43191617",
+      "title": "Targeting Pdia4 reveals a therapeutic axis for alleviating nerve injury-induced neuropathic pain behaviors.",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "publicationDate": "2026 Dec 22",
+      "authors": [
+        "He XY",
+        "Mauki DH",
+        "Yang HS"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191617/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
+    },
+    {
+      "id": "43191502",
+      "title": "Quantitative Biophysical Modeling for Mechanomedicine.",
+      "journal": "Advanced biology",
       "publicationDate": "2026 Dec",
       "authors": [
-        "van Laere K",
-        "Lodeweyckx T",
-        "Celen S"
+        "Francis EA",
+        "Rangamani P"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43185742/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191502/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43184998",
-      "title": "Abstract Supplement: Biomarkers.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "id": "43191499",
+      "title": "Population Pharmacokinetics Supports Pembrolizumab De-Escalation While Meeting Target Exposure in Advanced Non-Small Cell Lung Cancer.",
+      "journal": "Pharmacology research & perspectives",
       "publicationDate": "2026 Dec",
       "authors": [
-        "Wildsmith K",
-        "Horie K",
-        "Barthélemy NR"
+        "Oma AK",
+        "Dreesen E",
+        "Hallin EI"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184998/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191499/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43184942",
-      "title": "Navigating FDA Regulatory Requirements and Technical Barriers for Stem Cell Therapeutics.",
-      "journal": "Tissue engineering and regenerative medicine",
-      "publicationDate": "2026 Dec 14",
+      "id": "43191310",
+      "title": "Case Report: d-Penicillamine-Induced Nephrotic Syndrome in a Dog.",
+      "journal": "Veterinary medicine and science",
+      "publicationDate": "2027 Jan",
       "authors": [
-        "Jennings JR",
-        "Kim M",
-        "Kim SJ"
+        "Michalak SR",
+        "Ullal T",
+        "Palm CA"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184942/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191310/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43184747",
-      "title": "Longitudinal exposure-response modeling of tumor size and ctDNA dynamics in MET exon 14 positive non-small cell lung cancer during treatment with tepotinib.",
-      "journal": "Cancer chemotherapy and pharmacology",
-      "publicationDate": "2026 Dec 14",
+      "id": "43191109",
+      "title": "Beyond pharmacology: nocebo responses and adverse events in neurological disorders - implications for clinical trials and practice.",
+      "journal": "Pain management",
+      "publicationDate": "2026 Dec 15",
       "authors": [
-        "Terranova N",
-        "Krekels EHJ",
-        "Amato F"
+        "Deligianni C",
+        "Panayiotou D",
+        "Amanzio M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184747/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191109/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43184676",
-      "title": "Antimicrobial Susceptibility and Resistance Phenotypes of Acinetobacter baumannii Complex Isolates at a Tertiary Care Hospital in Coastal Andhra Pradesh.",
-      "journal": "Annals of African medicine",
-      "publicationDate": "2026 Dec 13",
+      "id": "43191058",
+      "title": "Evaluation of an ambulatory clinical pharmacist oral oncolytic pilot program.",
+      "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+      "publicationDate": "2026 Dec 15",
       "authors": [
-        "Acharya A",
-        "Sulakhe R",
-        "Rao DA"
+        "Alley A",
+        "Froessl L",
+        "Fatabhoy I"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184676/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191058/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43184605",
-      "title": "Abstract Supplement: Biomarkers.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "2026 Dec",
+      "id": "43191049",
+      "title": "Narsoplimab-wuug in the evolving management of hematopoietic stem cell transplant-associated thrombotic microangiopathy.",
+      "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+      "publicationDate": "2026 Dec 15",
       "authors": [
-        "Arnold M",
-        "Krumsiek J",
-        "Batra R"
+        "Thomas LV",
+        "Kararić I",
+        "Thurston MM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43184605/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191049/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43183224",
-      "title": "Incidence of inflammatory bowel disease among biologic-treated inflammatory arthritis: A retrospective cohort study from two tertiary centers of a Saudi national health network.",
-      "journal": "Saudi journal of gastroenterology : official journal of the Saudi Gastroenterology Association",
-      "publicationDate": "2026 Dec 14",
+      "id": "43190961",
+      "title": "Prediction of Recurrent Asthma Exacerbations Using Machine Learning Techniques within the PharmLines Initiative.",
+      "journal": "Pulmonary therapy",
+      "publicationDate": "2026 Dec 15",
       "authors": [
-        "Fatani BM",
-        "Albeladi BF",
-        "Baghdadi SS"
+        "Mommers I",
+        "Bijlsma MJ",
+        "Bos JHJ"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43183224/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43190961/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     },
     {
-      "id": "43183143",
-      "title": "Molecular epidemiology of carbapenem-resistant Klebsiella pneumoniae with high-level resistance to eravacycline in Guangdong Province, China.",
-      "journal": "Microbiology spectrum",
-      "publicationDate": "2026 Dec 14",
+      "id": "43190939",
+      "title": "The Perceptions of Healthcare Staff and Hospital In-Patients on the Management of Patients' Reported Histories of Adverse Drug Reactions: An Exploratory Qualitative Study.",
+      "journal": "Drug safety",
+      "publicationDate": "2026 Dec 15",
       "authors": [
-        "Dai X",
-        "Tang S",
-        "Chen G"
+        "Mahmoud A",
+        "Abdelaziz S",
+        "Boucher C"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43183143/",
-      "retrievedAt": "2026-12-15T03:06:27.451Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43190939/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
+    },
+    {
+      "id": "43190897",
+      "title": "Tracking progress of gadopiclenol and gadoquatrane: a scoping review on efficacy, safety, and pharmacokinetics.",
+      "journal": "La Radiologia medica",
+      "publicationDate": "2026 Dec 15",
+      "authors": [
+        "Mallio CA",
+        "Poggiarelli L",
+        "van der Molen AJ"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43190897/",
+      "retrievedAt": "2026-12-16T02:45:27.172Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
