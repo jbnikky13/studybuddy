@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T17:44:44.771Z",
+  "generatedAt": "2026-12-17T13:56:39.713Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/17",
-    "through": "2026/12/16",
+    "from": "2026/09/18",
+    "through": "2026/12/17",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,194 +11,193 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43196875",
-      "title": "Infection Prevention Strategies in Neuromodulation: Real-World Antibiotic Prophylaxis and Staphylococcus aureus Screening Practices in the Benelux Region.",
-      "journal": "Neuromodulation : journal of the International Neuromodulation Society",
-      "publicationDate": "2026 Oct 31",
+      "id": "43200786",
+      "title": "Baxdrostat: from structure-based aldosterone Synthase inhibition to clinical translation in cardiovascular-renal disease.",
+      "journal": "Expert opinion on pharmacotherapy",
+      "publicationDate": "2026 Dec 17",
       "authors": [
-        "Goudman L",
-        "Kallewaard JW",
-        "BNS consortium"
+        "Rana N",
+        "Patel A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196875/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200786/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
     },
     {
-      "id": "43196651",
-      "title": "Commentary: Cannabigerol-Welcome to the majors!",
-      "journal": "British journal of clinical pharmacology",
+      "id": "43200728",
+      "title": "[Medication use patterns and treatment target achievement in elderly patients with rheumatoid arthritis: A cross-sectional study].",
+      "journal": "Beijing da xue xue bao. Yi xue ban = Journal of Peking University. Health sciences",
+      "publicationDate": "2026 Dec 18",
+      "authors": [
+        "Ge J",
+        "Han Y",
+        "Zhao J"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200728/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
+    },
+    {
+      "id": "43200689",
+      "title": "Endoplasmic Reticulum-Localized Organic Anion Transporter 2 Mediates the Zidovudine-Probenecid Interaction.",
+      "journal": "Clinical pharmacology and therapeutics",
       "publicationDate": "2026 Dec 16",
       "authors": [
-        "Russo EB"
+        "Dai S",
+        "Arakawa H",
+        "Yoshikado T"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196651/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200689/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
     },
     {
-      "id": "43196517",
-      "title": "The cost of resistance: macrolide resistance in Mycoplasma genitalium is associated with an in vitro fitness disadvantage.",
-      "journal": "Microbiology spectrum",
+      "id": "43200642",
+      "title": "Dioscin attenuates diabetic kidney disease through modulation of the PCSK9-mediated TLR4/NF-κB signaling pathway.",
+      "journal": "Renal failure",
+      "publicationDate": "2026 Dec",
+      "authors": [
+        "Yin M",
+        "Liu H",
+        "Cui Y"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200642/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
+    },
+    {
+      "id": "43200573",
+      "title": "Animal models of myopia: Experimental design, causal inference, and translational limitations.",
+      "journal": "Animal models and experimental medicine",
       "publicationDate": "2026 Dec 16",
       "authors": [
-        "Raundorf-Medina C",
-        "Tulsiani Drud S",
-        "Bekkevold Johansen HF"
+        "Zhang J",
+        "Li Z"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196517/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200573/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
     },
     {
-      "id": "43196512",
-      "title": "Distinguishing Acinetobacter baumannii within the Acinetobacter calcoaceticus-baumannii complex using a topA-targeted RPA/CRISPR-Cas13a-based detection assay.",
-      "journal": "Microbiology spectrum",
+      "id": "43200570",
+      "title": "First-in-human safety, pharmacokinetics, and pharmacodynamics of MSD-001 (5-MeO-MiPT), an oral tryptamine psychedelic, in healthy adults.",
+      "journal": "Journal of psychopharmacology (Oxford, England)",
       "publicationDate": "2026 Dec 16",
       "authors": [
-        "Chinli R",
-        "Phongpratheepchai N",
-        "Nitayanon P"
+        "Krol FJ",
+        "Jacobs GE",
+        "Borghans LGJM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196512/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200570/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
     },
     {
-      "id": "43196434",
-      "title": "Immune checkpoint inhibitor-associated toxicities in hepatocellular carcinoma: a pharmacovigilance study of hospitalization, fatal outcomes, and report-level correlates of severe clinical event reporting.",
-      "journal": "Expert opinion on drug metabolism & toxicology",
+      "id": "43200534",
+      "title": "Integrative Approaches to Uncover the Mechanisms of Modified Guizhi Fuling Formula against Benign Prostatic Hyperplasia: Untargeted and Targeted Metabolomics, Network Pharmacology and Experimental Validation.",
+      "journal": "Current pharmaceutical design",
+      "publicationDate": "2026 Dec 10",
+      "authors": [
+        "Zhang Y",
+        "Zou Q",
+        "Fan X"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200534/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
+    },
+    {
+      "id": "43200532",
+      "title": "Robinin: Mechanistic Pharmacology, Signaling Pathways, and Therapeutic Development Potential of a Flavonol Glycoside.",
+      "journal": "Current pharmaceutical design",
+      "publicationDate": "2026 Dec 10",
+      "authors": [
+        "Abdel-Rasol MA",
+        "El-Sayed WM"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200532/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
+    },
+    {
+      "id": "43200530",
+      "title": "Nanocochleate Delivery Of Lapatinib: Formulation Optimization, Bioavailability, Tissue Distribution, And In Vitro Cell-Cycle Effects.",
+      "journal": "Current cancer drug targets",
+      "publicationDate": "2026 Dec 10",
+      "authors": [
+        "Shelake S",
+        "Patil S",
+        "Sutar S"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200530/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
+    },
+    {
+      "id": "43200519",
+      "title": "Systematic Review of Artificial Intelligence and Machine Learning in Network Pharmacology and Natural Products Drug Discovery Technologies.",
+      "journal": "Current drug discovery technologies",
+      "publicationDate": "2026 Dec 10",
+      "authors": [
+        "Gomase VS",
+        "Sharma R",
+        "Dhamane SP"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200519/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
+    },
+    {
+      "id": "43200221",
+      "title": "Increased Ceftriaxone Exposure in Hospitalized Patients with Decompensated Cirrhosis (TACTILE Study).",
+      "journal": "Clinical pharmacology and therapeutics",
       "publicationDate": "2026 Dec 16",
       "authors": [
-        "Tashkandi WA",
-        "Lawson J",
-        "Kabir F"
+        "Ezzafzafi S",
+        "van Hest RM",
+        "Mulder MB"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196434/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200221/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
     },
     {
-      "id": "43196414",
-      "title": "Evolving Standards: 2026 Versus 2017 Update of the Consensus Guidelines for Therapeutic Drug Monitoring in Neuropsychopharmacology.",
-      "journal": "Therapeutic drug monitoring",
-      "publicationDate": "2026 Dec 16",
+      "id": "43200082",
+      "title": "PREDICT-AML: personalized response via drug interaction with cellular traits for acute myeloid leukemia.",
+      "journal": "Journal of translational medicine",
+      "publicationDate": "2026 Sep 24",
       "authors": [
-        "Ansermot N",
-        "Hart XM",
-        "Gründer G"
+        "Al-Ani M",
+        "Jani SP",
+        "Bensmail H"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196414/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
-    },
-    {
-      "id": "43196343",
-      "title": "Getting the Regimen Right: Dosing Frequency and Titration in the Nonclinical Safety Assessment of Long-Acting Metabolic Peptides.",
-      "journal": "International journal of toxicology",
-      "publicationDate": "2026 Dec 16",
-      "authors": [
-        "Minocherhomji S",
-        "Heinz-Taheny K",
-        "Nofsinger R"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196343/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
-    },
-    {
-      "id": "43196331",
-      "title": "UPLC-MS-Based Analysis of Blood-Brain Components Reveals the Mechanism of Sanhuang Xiexin Decoction in Ameliorating Hepatic Encephalopathy.",
-      "journal": "Phytochemical analysis : PCA",
-      "publicationDate": "2026 Dec 16",
-      "authors": [
-        "Zhou R",
-        "Shan BY",
-        "Xue ZZ"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196331/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
-    },
-    {
-      "id": "43196210",
-      "title": "Toxic epidermal necrolysis with concurrent severe liver injury after nivolumab plus ipilimumab in a patient receiving aromatic anticonvulsants: A case report on multidrug causality assessment.",
-      "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
-      "publicationDate": "2026 Dec 16",
-      "authors": [
-        "Kayauman S",
-        "Hazinedar E",
-        "Karahan I"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196210/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
-    },
-    {
-      "id": "43196142",
-      "title": "Androgen Receptor Pathway Inhibitors and Direct Oral Anticoagulants: A Narrative Review of Pharmacokinetic and Clinical Evidence.",
-      "journal": "The Annals of pharmacotherapy",
-      "publicationDate": "2026 Dec 16",
-      "authors": [
-        "Rodriguez AR",
-        "Caíña López S",
-        "González Fernández T"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196142/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
-    },
-    {
-      "id": "43196126",
-      "title": "Do community pharmacies add value to immunisation programmes? A systematic review from the UK between 2015 and 2025.",
-      "journal": "BMJ public health",
-      "publicationDate": "2026",
-      "authors": [
-        "Thomas KA",
-        "Ismail SA",
-        "Chantler T"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196126/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
-    },
-    {
-      "id": "43195990",
-      "title": "Healthcare transition & role of pharmacist in obesity care delivery in Saudi Arabia: expert consensus.",
-      "journal": "Journal of pharmaceutical policy and practice",
-      "publicationDate": "2026",
-      "authors": [
-        "Alshennawi M",
-        "Alsifri S",
-        "Alshehri AA"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43195990/",
-      "retrievedAt": "2026-12-16T17:44:44.771Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43200082/",
+      "retrievedAt": "2026-12-17T13:56:39.713Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
