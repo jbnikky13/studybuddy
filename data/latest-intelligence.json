@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T13:34:41.802Z",
+  "generatedAt": "2026-12-19T12:54:33.652Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/19",
-    "through": "2026/12/18",
+    "from": "2026/09/20",
+    "through": "2026/12/19",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,194 +11,192 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43208723",
-      "title": "Stocked for Emergencies, But Does the Patient's Prescriber or Pharmacist Know?",
-      "journal": "Missouri medicine",
-      "publicationDate": "2026 Nov-Dec",
-      "authors": [
-        "Bollmeier SG",
-        "Newsome D",
-        "Griggs S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208723/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
-    },
-    {
-      "id": "43208663",
-      "title": "Insights from penicillin allergy de-labelling encounters at a large US health system.",
-      "journal": "JAC-antimicrobial resistance",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Eippert ML",
-        "Jiang B",
-        "Norton DT"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208663/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
-    },
-    {
-      "id": "43208659",
-      "title": "Development and early implementation of national veterinary antimicrobial stewardship interventions in Zambia: a One Health implementation study.",
-      "journal": "JAC-antimicrobial resistance",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Bwalya EC",
-        "Muzandu K",
-        "Mangani A"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208659/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
-    },
-    {
-      "id": "43208648",
-      "title": "Roasting-Induced Alterations in Fatty Acid Profiles of Eight Commercial Edible Nuts: An Integrated GC-MS, Chemometric, and Network Pharmacology Study.",
-      "journal": "International journal of food science",
+      "id": "43213324",
+      "title": "Integrated Network Pharmacology and Experimental Assessment of the Potential Anti-Breast Cancer Mechanisms of Taxifolin.",
+      "journal": "BioMed research international",
       "publicationDate": "2026",
       "authors": [
-        "Fayez S",
-        "Fahmy NM",
-        "Gad HA"
+        "Weremfo A",
+        "Oduro FO"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208648/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213324/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
     },
     {
-      "id": "43208627",
-      "title": "Bloodstream Acinetobacter baumannii and Pseudomonas aeruginosa in Southern Saudi Arabia: A 13-Year Phenotypic Antimicrobial Non-Susceptibility Surveillance Study.",
-      "journal": "Saudi medical journal",
+      "id": "43213304",
+      "title": "Clinical usefulness and limitations of implementing measurements of oral anticoagulant drugs in cardiovascular diseases. A clinical consensus statement of the ESC Working Group on Cardiovascular Pharmacotherapy and the ESC Working Group on Thrombosis.",
+      "journal": "European heart journal. Cardiovascular pharmacotherapy",
+      "publicationDate": "2026 Dec 17",
+      "authors": [
+        "Gouin-Thibault I",
+        "Shaw JR",
+        "Bidkeli B"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213304/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
+    },
+    {
+      "id": "43213247",
+      "title": "Design and Evaluation of Pyrrole Carboxamide Derivatives as Potent Extracellular Signal-Regulated Kinase 5 Inhibitors Through 3D-QSAR Modeling, Molecular Docking and Computational Analysis.",
+      "journal": "ChemistryOpen",
+      "publicationDate": "2027 Jan",
+      "authors": [
+        "Dakhama A",
+        "Toughzaoui A",
+        "Drajou A"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213247/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
+    },
+    {
+      "id": "43213240",
+      "title": "Stakeholder Perspectives on Antimicrobial Prescribing Practices in Dentistry and a Potential National Dental Antibiotic Audit and Feedback Intervention.",
+      "journal": "Australian dental journal",
+      "publicationDate": "2026 Dec 19",
+      "authors": [
+        "Kangutkar T",
+        "Thursky K",
+        "Hall L"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213240/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
+    },
+    {
+      "id": "43213229",
+      "title": "Betaine, a beneficial exercise mimetic, protects against ischaemic/reperfusion-induced cardiac arrhythmia in diabetic rats via NOS1-dependent mechanisms.",
+      "journal": "British journal of pharmacology",
+      "publicationDate": "2026 Dec 18",
+      "authors": [
+        "Wei S",
+        "Sun H",
+        "Xiao J"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213229/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
+    },
+    {
+      "id": "43213226",
+      "title": "Abstract Supplement: Drug Development.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
       "publicationDate": "2026 Dec",
       "authors": [
-        "Shabi YM",
-        "Buhran LA",
-        "Hadi GM"
+        "Polydoro M",
+        "Agajanov T",
+        "Flagstad P"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208627/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213226/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
     },
     {
-      "id": "43208608",
-      "title": "Antimicrobial stewardship programme: impacts on prescribing practices at a primary healthcare facility in Ghana.",
-      "journal": "JAC-antimicrobial resistance",
+      "id": "43213224",
+      "title": "Abstract Supplement: Drug Development.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
       "publicationDate": "2026 Dec",
       "authors": [
-        "Ameyaw JAO",
-        "Osei-Mensah OYN",
-        "Suallah SM"
+        "Kumar S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208608/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213224/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
     },
     {
-      "id": "43208493",
-      "title": "Awareness gaps and barriers to early detection of digestive cancers in Benin: a cross-sectional study among primary healthcare workers and the general population.",
-      "journal": "BMJ public health",
-      "publicationDate": "2026",
-      "authors": [
-        "Merabtine T",
-        "Sehoun JME",
-        "Houssou MDS"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208493/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
-    },
-    {
-      "id": "43208439",
-      "title": "Chemoradiotherapy for Limited-Stage Small-Cell Lung Cancer in a Patient Undergoing Peritoneal Dialysis: A Case Report.",
-      "journal": "Respirology case reports",
+      "id": "43213177",
+      "title": "Abstract Supplement: Drug Development.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
       "publicationDate": "2026 Dec",
       "authors": [
-        "Sakamoto H",
-        "Tanaka H",
-        "Makiguchi T"
+        "Wang WX",
+        "Islam J",
+        "Prajapati P"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208439/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213177/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
     },
     {
-      "id": "43208420",
-      "title": "In Silico Evaluation of Xanthone Derivatives from an In-House Library against Wild-Type and Mutant EGFR-TKs.",
-      "journal": "ACS omega",
-      "publicationDate": "2026 Dec 15",
+      "id": "43213172",
+      "title": "Abstract Supplement: Drug Development.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publicationDate": "2026 Dec",
       "authors": [
-        "Halimi YF",
-        "Todsaporn D",
-        "Aonbangkhen C"
+        "Moughamian AJ",
+        "Vallee L",
+        "Kile S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208420/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213172/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
     },
     {
-      "id": "43208326",
-      "title": "In Vivo Pharmacokinetics and Tissue Distribution Profile of a Wnt/β-Catenin Pathway-Targeting Anticancer Cassane Diterpene Isolated from Caesalpinia pulcherrima.",
-      "journal": "ACS omega",
-      "publicationDate": "2026 Dec 15",
+      "id": "43213153",
+      "title": "Abstract Supplement: Drug Development.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publicationDate": "2026 Dec",
       "authors": [
-        "De Vass Gunawardane S",
-        "Epitawala Arachchige OV",
-        "Wijerathne SK"
+        "Lee S",
+        "Jeoung SK",
+        "Kwon Y"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208326/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213153/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
     },
     {
-      "id": "43208264",
-      "title": "Pinoresinol: Synthetic Pathways, Metabolic Landscape, Bioactivity, and AI-Assisted Optimization.",
-      "journal": "ACS omega",
-      "publicationDate": "2026 Dec 15",
+      "id": "43213144",
+      "title": "Abstract Supplement: Drug Development.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publicationDate": "2026 Dec",
       "authors": [
-        "Huang Q",
-        "Wang X",
-        "Yang H"
+        "Nurani A",
+        "Pramastya H"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208264/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213144/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
     },
     {
-      "id": "43208257",
-      "title": "GLP-1 Receptor Agonists in Civil Aircrew: Evidence, Regulatory Divergence, and a Proposal for Harmonized Certification.",
-      "journal": "Cureus",
-      "publicationDate": "2026 Nov",
+      "id": "43213141",
+      "title": "Abstract Supplement: Drug Development.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publicationDate": "2026 Dec",
       "authors": [
-        "Minoretti P"
+        "Short SM",
+        "Khalifa M",
+        "Goff J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43208257/",
-      "retrievedAt": "2026-12-18T13:34:41.802Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213141/",
+      "retrievedAt": "2026-12-19T12:54:33.652Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
