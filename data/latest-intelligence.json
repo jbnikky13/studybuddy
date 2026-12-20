@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T12:54:33.652Z",
+  "generatedAt": "2026-12-20T12:59:53.899Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/20",
-    "through": "2026/12/19",
+    "from": "2026/09/21",
+    "through": "2026/12/20",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,192 +11,193 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43213324",
-      "title": "Integrated Network Pharmacology and Experimental Assessment of the Potential Anti-Breast Cancer Mechanisms of Taxifolin.",
-      "journal": "BioMed research international",
+      "id": "43217597",
+      "title": "Biosimilars for retinal diseases: recent advances and remaining challenges.",
+      "journal": "Current opinion in ophthalmology",
+      "publicationDate": "2026 Dec 9",
+      "authors": [
+        "Simoes P",
+        "Ehlers JP",
+        "Talcott KE"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217597/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
+    },
+    {
+      "id": "43217536",
+      "title": "Acute Kidney Injury With Septic Shock and Carbapenem-Resistant Acinetobacter baumannii Peritonitis in Infancy: A Rare Case Report.",
+      "journal": "Cureus",
+      "publicationDate": "2026 Nov",
+      "authors": [
+        "Singh R",
+        "Hameed A",
+        "Meena I"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217536/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
+    },
+    {
+      "id": "43217500",
+      "title": "Comparative External Validation of Published Population Pharmacokinetic Models of Imipenem in Critically Ill Adults Receiving Continuous Renal Replacement Therapy.",
+      "journal": "Drug design, development and therapy",
       "publicationDate": "2026",
       "authors": [
-        "Weremfo A",
-        "Oduro FO"
+        "Li D",
+        "Ruan Y",
+        "Zhou J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213324/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217500/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
     },
     {
-      "id": "43213304",
-      "title": "Clinical usefulness and limitations of implementing measurements of oral anticoagulant drugs in cardiovascular diseases. A clinical consensus statement of the ESC Working Group on Cardiovascular Pharmacotherapy and the ESC Working Group on Thrombosis.",
-      "journal": "European heart journal. Cardiovascular pharmacotherapy",
-      "publicationDate": "2026 Dec 17",
+      "id": "43217481",
+      "title": "Cross-Cultural Adaptation and Psychometric Evaluation of the Polish Community Pharmacy Survey on Patient Safety Culture.",
+      "journal": "Drug, healthcare and patient safety",
+      "publicationDate": "2026",
       "authors": [
-        "Gouin-Thibault I",
-        "Shaw JR",
-        "Bidkeli B"
+        "Karauda D",
+        "Świtalski J",
+        "Gibek K"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213304/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217481/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
     },
     {
-      "id": "43213247",
-      "title": "Design and Evaluation of Pyrrole Carboxamide Derivatives as Potent Extracellular Signal-Regulated Kinase 5 Inhibitors Through 3D-QSAR Modeling, Molecular Docking and Computational Analysis.",
-      "journal": "ChemistryOpen",
-      "publicationDate": "2027 Jan",
+      "id": "43217308",
+      "title": "Tranexamic Acid in Otolaryngology: A Scoping Review of Applications, Reported Efficacy, and Mechanistic Concordance.",
+      "journal": "Laryngoscope investigative otolaryngology",
+      "publicationDate": "2026 Dec",
       "authors": [
-        "Dakhama A",
-        "Toughzaoui A",
-        "Drajou A"
+        "Faramarzi A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213247/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217308/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
     },
     {
-      "id": "43213240",
-      "title": "Stakeholder Perspectives on Antimicrobial Prescribing Practices in Dentistry and a Potential National Dental Antibiotic Audit and Feedback Intervention.",
-      "journal": "Australian dental journal",
+      "id": "43217302",
+      "title": "Gan Ai Kang Fu Formula Plus Hepatic Arterial Infusion Chemotherapy and Targeted Immunotherapy in Intermediate-to-Advanced Hepatocellular Carcinoma: Retrospective Evaluation of Clinical Outcomes and the Association of HSPA4 with Therapeutic Response.",
+      "journal": "Journal of hepatocellular carcinoma",
+      "publicationDate": "2026",
+      "authors": [
+        "Wang J",
+        "Jian W",
+        "Ye S"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217302/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
+    },
+    {
+      "id": "43217298",
+      "title": "PI3K/AKT/mTOR Signaling in Acute Pancreatitis: Cell-Specific Mechanisms, Phase-Dependent Effects, and Therapeutic Implications.",
+      "journal": "Biologics : targets & therapy",
+      "publicationDate": "2026",
+      "authors": [
+        "Chooklin S",
+        "Chuklin S"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217298/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
+    },
+    {
+      "id": "43217269",
+      "title": "Development of a Random Forest-Based Predictive Model for Carbapenem Prescription Appropriateness in China.",
+      "journal": "Journal of multidisciplinary healthcare",
+      "publicationDate": "2026",
+      "authors": [
+        "Wang Z",
+        "Zulinuer Y",
+        "Chen S"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217269/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
+    },
+    {
+      "id": "43217210",
+      "title": "Future of artificial intelligence in healthcare: Knowledge, attitudes, and acceptance by healthcare workers in Ghana- A quantitative cross-sectional case study.",
+      "journal": "Digital health",
+      "publicationDate": "2026 Jan-Dec",
+      "authors": [
+        "Yarney L",
+        "Tanoa Yelbert JM",
+        "Kofi Agboh HN"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217210/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
+    },
+    {
+      "id": "43217028",
+      "title": "Ginseng Exosome-Capped Gold Nanocluster-siCD47 Complex for Lung Cancer Immunotherapy.",
+      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+      "publicationDate": "2026 Dec 20",
+      "authors": [
+        "Zhang N",
+        "Fan M",
+        "Zheng W"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217028/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
+    },
+    {
+      "id": "43216849",
+      "title": "[Translated article] Patient-reported experiences of heart failure patients regarding their pharmacotherapy following emergency department discharge: Red-IC-URG project.",
+      "journal": "Farmacia hospitalaria : organo oficial de expresion cientifica de la Sociedad Espanola de Farmacia Hospitalaria",
       "publicationDate": "2026 Dec 19",
       "authors": [
-        "Kangutkar T",
-        "Thursky K",
-        "Hall L"
+        "Ruiz Ramos J",
+        "Muñoz García M",
+        "de Lorenzo Pinto A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213240/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43216849/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
     },
     {
-      "id": "43213229",
-      "title": "Betaine, a beneficial exercise mimetic, protects against ischaemic/reperfusion-induced cardiac arrhythmia in diabetic rats via NOS1-dependent mechanisms.",
-      "journal": "British journal of pharmacology",
-      "publicationDate": "2026 Dec 18",
+      "id": "43216829",
+      "title": "Ropeginterferon alfa-2b as a Potential Disease-Modifying Therapy in Polycythemia Vera: From Molecular Design to Clinical Outcomes.",
+      "journal": "Clinical therapeutics",
+      "publicationDate": "2026 Dec 19",
       "authors": [
-        "Wei S",
-        "Sun H",
-        "Xiao J"
+        "Imada S",
+        "Wu CT",
+        "Chang S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213229/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
-    },
-    {
-      "id": "43213226",
-      "title": "Abstract Supplement: Drug Development.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Polydoro M",
-        "Agajanov T",
-        "Flagstad P"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213226/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
-    },
-    {
-      "id": "43213224",
-      "title": "Abstract Supplement: Drug Development.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Kumar S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213224/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
-    },
-    {
-      "id": "43213177",
-      "title": "Abstract Supplement: Drug Development.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Wang WX",
-        "Islam J",
-        "Prajapati P"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213177/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
-    },
-    {
-      "id": "43213172",
-      "title": "Abstract Supplement: Drug Development.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Moughamian AJ",
-        "Vallee L",
-        "Kile S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213172/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
-    },
-    {
-      "id": "43213153",
-      "title": "Abstract Supplement: Drug Development.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Lee S",
-        "Jeoung SK",
-        "Kwon Y"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213153/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
-    },
-    {
-      "id": "43213144",
-      "title": "Abstract Supplement: Drug Development.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Nurani A",
-        "Pramastya H"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213144/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
-    },
-    {
-      "id": "43213141",
-      "title": "Abstract Supplement: Drug Development.",
-      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Short SM",
-        "Khalifa M",
-        "Goff J"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213141/",
-      "retrievedAt": "2026-12-19T12:54:33.652Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43216829/",
+      "retrievedAt": "2026-12-20T12:59:53.899Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
