@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T12:59:53.899Z",
+  "generatedAt": "2026-12-21T16:31:54.008Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/21",
-    "through": "2026/12/20",
+    "from": "2026/09/22",
+    "through": "2026/12/21",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,193 +11,188 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43217597",
-      "title": "Biosimilars for retinal diseases: recent advances and remaining challenges.",
-      "journal": "Current opinion in ophthalmology",
-      "publicationDate": "2026 Dec 9",
+      "id": "43219837",
+      "title": "Beyond the Campus: Science as the Foundation of Our Next Chapter.",
+      "journal": "Acta medica (Hradec Kralove)",
+      "publicationDate": "2026",
       "authors": [
-        "Simoes P",
-        "Ehlers JP",
-        "Talcott KE"
+        "Hejna P"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217597/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219837/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
     },
     {
-      "id": "43217536",
-      "title": "Acute Kidney Injury With Septic Shock and Carbapenem-Resistant Acinetobacter baumannii Peritonitis in Infancy: A Rare Case Report.",
+      "id": "43219793",
+      "title": "Exploring the pharmacokinetics of novel drugs to TREAT schizophrenia and bipolar I disorder.",
+      "journal": "Expert opinion on drug metabolism & toxicology",
+      "publicationDate": "2026 Dec 21",
+      "authors": [
+        "Spina E",
+        "Cicala G",
+        "de Leon J"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219793/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
+    },
+    {
+      "id": "43219710",
+      "title": "Towards an integrated human-centred paradigm in cancer drug discovery and prevention research: the need to develop a dynamic, interdisciplinary workforce.",
+      "journal": "NAM journal",
+      "publicationDate": "2026",
+      "authors": [
+        "Cassotta M",
+        "Gurusamy K",
+        "Heavey S"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219710/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
+    },
+    {
+      "id": "43219709",
+      "title": "Knowledge, attitudes and practices regarding antimicrobial resistance and antimicrobial stewardship among poultry farmers across intensive and backyard production systems in Pakistan.",
+      "journal": "Veterinary and animal science",
+      "publicationDate": "2027 Mar",
+      "authors": [
+        "Rasheed M",
+        "Mektrirat R",
+        "Chaisowwong W"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219709/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
+    },
+    {
+      "id": "43219654",
+      "title": "Evaluation of pharmacokinetic and toxicity profiles of 2-amino-5-oxo-4-aryl-5,6,7,8-tetrahydro-4H-chromene-3-carbonitrile derivatives for drug development, an in silico study.",
+      "journal": "Toxicology reports",
+      "publicationDate": "2026 Dec",
+      "authors": [
+        "Soltani M",
+        "Hosseini M",
+        "Asadipour A"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219654/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
+    },
+    {
+      "id": "43219635",
+      "title": "From release curves to therapeutic function: rethinking preclinical evaluation of drug-eluting electrospun biomaterials.",
+      "journal": "Biomaterials and biosystems",
+      "publicationDate": "2026 Dec",
+      "authors": [
+        "Maboudi A"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219635/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
+    },
+    {
+      "id": "43219549",
+      "title": "Support Vector Machine Screening for Dual Adenosine A2A Receptor Antagonists and Monoamine Oxidase B Inhibitors.",
       "journal": "Cureus",
       "publicationDate": "2026 Nov",
       "authors": [
-        "Singh R",
-        "Hameed A",
-        "Meena I"
+        "Aisin I"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217536/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219549/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
     },
     {
-      "id": "43217500",
-      "title": "Comparative External Validation of Published Population Pharmacokinetic Models of Imipenem in Critically Ill Adults Receiving Continuous Renal Replacement Therapy.",
-      "journal": "Drug design, development and therapy",
+      "id": "43219474",
+      "title": "Benchmarking Large Language Model Aminoglycoside Renal-Safety Recommendations in Sepsis: A Dual-Cohort ICU Simulation.",
+      "journal": "Infectious diseases & clinical microbiology",
+      "publicationDate": "2026 Nov",
+      "authors": [
+        "Özkan G"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219474/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
+    },
+    {
+      "id": "43219410",
+      "title": "An all-bioactive glycyrrhizic acid ammonium salt-ginsenoside Rb1 supramolecular hydrogel improves diabetic perforator flap survival and is associated with immune-vascular remodeling.",
+      "journal": "Burns & trauma",
       "publicationDate": "2026",
       "authors": [
-        "Li D",
-        "Ruan Y",
-        "Zhou J"
+        "Cao Z",
+        "Huang C",
+        "Yang Y"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217500/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219410/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
     },
     {
-      "id": "43217481",
-      "title": "Cross-Cultural Adaptation and Psychometric Evaluation of the Polish Community Pharmacy Survey on Patient Safety Culture.",
-      "journal": "Drug, healthcare and patient safety",
-      "publicationDate": "2026",
+      "id": "43219326",
+      "title": "Real-world assessment of immunosuppressant-related adverse drug reaction using the FDA Adverse Event Reporting System.",
+      "journal": "Immunopharmacology and immunotoxicology",
+      "publicationDate": "2026 Dec 21",
       "authors": [
-        "Karauda D",
-        "Świtalski J",
-        "Gibek K"
+        "Zhang S",
+        "Xu X",
+        "Han M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217481/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219326/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
     },
     {
-      "id": "43217308",
-      "title": "Tranexamic Acid in Otolaryngology: A Scoping Review of Applications, Reported Efficacy, and Mechanistic Concordance.",
-      "journal": "Laryngoscope investigative otolaryngology",
-      "publicationDate": "2026 Dec",
+      "id": "43219287",
+      "title": "Study on the Effects of Salt-Processed Psoraleae Fructus on Bone Metabolism-Related Indicators in Osteoporotic Mice and Associated Mechanisms Based on Dynamic Component-Efficacy Associations.",
+      "journal": "Phytotherapy research : PTR",
+      "publicationDate": "2026 Dec 21",
       "authors": [
-        "Faramarzi A"
+        "Zhou J",
+        "Wang B",
+        "Li H"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217308/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219287/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
     },
     {
-      "id": "43217302",
-      "title": "Gan Ai Kang Fu Formula Plus Hepatic Arterial Infusion Chemotherapy and Targeted Immunotherapy in Intermediate-to-Advanced Hepatocellular Carcinoma: Retrospective Evaluation of Clinical Outcomes and the Association of HSPA4 with Therapeutic Response.",
-      "journal": "Journal of hepatocellular carcinoma",
-      "publicationDate": "2026",
+      "id": "43219224",
+      "title": "Endostar Attenuates Post-Traumatic Heterotopic Ossification Following Achilles Tendon Injury in Mice Through Modulation of the Inflammation-Extracellular Matrix Remodeling-Angiogenesis Network.",
+      "journal": "Current molecular medicine",
+      "publicationDate": "2026 Dec 18",
       "authors": [
-        "Wang J",
-        "Jian W",
-        "Ye S"
+        "Xing X",
+        "Wang Y",
+        "Zhao Z"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217302/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
-    },
-    {
-      "id": "43217298",
-      "title": "PI3K/AKT/mTOR Signaling in Acute Pancreatitis: Cell-Specific Mechanisms, Phase-Dependent Effects, and Therapeutic Implications.",
-      "journal": "Biologics : targets & therapy",
-      "publicationDate": "2026",
-      "authors": [
-        "Chooklin S",
-        "Chuklin S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217298/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
-    },
-    {
-      "id": "43217269",
-      "title": "Development of a Random Forest-Based Predictive Model for Carbapenem Prescription Appropriateness in China.",
-      "journal": "Journal of multidisciplinary healthcare",
-      "publicationDate": "2026",
-      "authors": [
-        "Wang Z",
-        "Zulinuer Y",
-        "Chen S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217269/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
-    },
-    {
-      "id": "43217210",
-      "title": "Future of artificial intelligence in healthcare: Knowledge, attitudes, and acceptance by healthcare workers in Ghana- A quantitative cross-sectional case study.",
-      "journal": "Digital health",
-      "publicationDate": "2026 Jan-Dec",
-      "authors": [
-        "Yarney L",
-        "Tanoa Yelbert JM",
-        "Kofi Agboh HN"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217210/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
-    },
-    {
-      "id": "43217028",
-      "title": "Ginseng Exosome-Capped Gold Nanocluster-siCD47 Complex for Lung Cancer Immunotherapy.",
-      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
-      "publicationDate": "2026 Dec 20",
-      "authors": [
-        "Zhang N",
-        "Fan M",
-        "Zheng W"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217028/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
-    },
-    {
-      "id": "43216849",
-      "title": "[Translated article] Patient-reported experiences of heart failure patients regarding their pharmacotherapy following emergency department discharge: Red-IC-URG project.",
-      "journal": "Farmacia hospitalaria : organo oficial de expresion cientifica de la Sociedad Espanola de Farmacia Hospitalaria",
-      "publicationDate": "2026 Dec 19",
-      "authors": [
-        "Ruiz Ramos J",
-        "Muñoz García M",
-        "de Lorenzo Pinto A"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43216849/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
-    },
-    {
-      "id": "43216829",
-      "title": "Ropeginterferon alfa-2b as a Potential Disease-Modifying Therapy in Polycythemia Vera: From Molecular Design to Clinical Outcomes.",
-      "journal": "Clinical therapeutics",
-      "publicationDate": "2026 Dec 19",
-      "authors": [
-        "Imada S",
-        "Wu CT",
-        "Chang S"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43216829/",
-      "retrievedAt": "2026-12-20T12:59:53.899Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219224/",
+      "retrievedAt": "2026-12-21T16:31:54.008Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
