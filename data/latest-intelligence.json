@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T14:36:52.384Z",
+  "generatedAt": "2026-12-24T14:36:06.953Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/24",
-    "through": "2026/12/23",
+    "from": "2026/09/25",
+    "through": "2026/12/24",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,195 +11,191 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43230426",
-      "title": "Improving prescribing error reporting in an outpatient hospital pharmacy: A quality improvement initiative.",
-      "journal": "Qatar medical journal",
-      "publicationDate": "2026",
-      "authors": [
-        "Khalid S",
-        "Salih M",
-        "Salman R"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230426/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
-    },
-    {
-      "id": "43230425",
-      "title": "Chemotherapy-Induced Chemobrain and Cognitive Decline: A Pharmacological Perspective on Neurovascular Injury as a Therapeutic Target.",
-      "journal": "Advances in translational research",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Nagy D",
-        "Chandragiri SS",
-        "Kordestan KV"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230425/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
-    },
-    {
-      "id": "43230357",
-      "title": "Interactions between HIV infection, cannabis, and the brain.",
-      "journal": "NeuroImmune pharmacology and therapeutics",
-      "publicationDate": "2026 Dec 15",
-      "authors": [
-        "Avalos B",
-        "Searson EG",
-        "Iudicello J"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230357/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
-    },
-    {
-      "id": "43230284",
-      "title": "Beyond the Watch List: Antibiotic Prescribing for Adult Upper Respiratory Tract Infections in an Emergency Department in Bahrain.",
+      "id": "43237051",
+      "title": "Comparative Pharmacological and Clinical Characteristics of Potassium-Competitive Acid Blockers: A Systematic Review of Direct Head-to-Head Studies.",
       "journal": "Cureus",
       "publicationDate": "2026 Nov",
       "authors": [
-        "Alghanem S",
-        "Al Khalifa M",
-        "Alsubaie H"
+        "Haque S",
+        "Chandra R",
+        "Tiwari M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230284/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43237051/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     },
     {
-      "id": "43230266",
-      "title": "Intelligent Medical System Combined with Interdisciplinary Care Team for Community-Dwelling Older Adults with Mild Cognitive Impairment: A Randomized Controlled Trial.",
-      "journal": "Journal of multidisciplinary healthcare",
+      "id": "43237035",
+      "title": "The Silent Second Front: Multidrug-Resistant Trauma Infections in Collapsed Health Systems.",
+      "journal": "Infection and drug resistance",
       "publicationDate": "2026",
       "authors": [
-        "Tang J",
-        "Yang J"
+        "Akhter J",
+        "Maryam S",
+        "Faiz D"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230266/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43237035/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     },
     {
-      "id": "43230188",
-      "title": "Cohort Profile: The Systemic Use of Antibiotics and Laboratory Testing (SULA) Cohort, an Electronic Health Record Resource on Pediatric Outpatient Antibiotic Prescribing in the Finnish Private Healthcare Sector.",
-      "journal": "Clinical epidemiology",
+      "id": "43236846",
+      "title": "Glaucoma Management and Ocular Surface Disease: A Closer Look at Preservatives in Intraocular Pressure (IOP)-Lowering Medications.",
+      "journal": "Clinical optometry",
       "publicationDate": "2026",
       "authors": [
-        "Nieminen NM",
-        "Vuorinen AL",
-        "Hansas J"
+        "Ragha S",
+        "Mulliniks H",
+        "Kannarr BR"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230188/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236846/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     },
     {
-      "id": "43230180",
-      "title": "Brevilin A Suppresses Melanoma Growth and Identifies a miR-320c/NFKB1-Associated Regulatory Signature Linked to G2/M Arrest.",
-      "journal": "Drug design, development and therapy",
+      "id": "43236822",
+      "title": "Particulate Carriers and Matrix-Assisted Drug Delivery in Rodent Models of Post-Traumatic Stress Disorder: Experimental Evidence and Translational Limits.",
+      "journal": "International journal of nanomedicine",
       "publicationDate": "2026",
       "authors": [
-        "Chi Z",
-        "Liu Z",
-        "Feng Y"
+        "Qiang L"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230180/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236822/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     },
     {
-      "id": "43230178",
-      "title": "The Challenge of Cardiovascular Drug Combination Therapy: Poor Medication Adherence and Its Impact on PK/PD and Clinical Endpoints.",
-      "journal": "Patient preference and adherence",
+      "id": "43236821",
+      "title": "Breaking the Synovial Redox-Immune Feedback Circuit: A Two-Axis Framework for Spatiotemporally Precise Drug Delivery in Rheumatoid Arthritis.",
+      "journal": "International journal of nanomedicine",
       "publicationDate": "2026",
       "authors": [
-        "Randerath O",
-        "Reuter I",
-        "Despang P"
+        "Yu H",
+        "Zhang X",
+        "Yang S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230178/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236821/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     },
     {
-      "id": "43229915",
-      "title": "Nosocomial Infections and Associated Risk Factors Among Postoperative Maxillofacial Surgery Patients in Intensive Care: A Prospective Observational Study.",
-      "journal": "Cureus",
-      "publicationDate": "2026 Nov",
+      "id": "43236749",
+      "title": "Targeting post-translational modification networks in diabetic cognitive impairment: molecular mechanisms, pharmacological evidence and translational challenges.",
+      "journal": "Frontiers in pharmacology",
+      "publicationDate": "2026",
       "authors": [
-        "Ahmed MS",
-        "Jahan F",
-        "Akhter M"
+        "Wang J",
+        "Zhang H",
+        "Xie H"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43229915/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236749/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     },
     {
-      "id": "43229768",
-      "title": "Pre-Dose Nuclear Magnetic Resonance Spectroscopy Metabolomics for Predicting Vancomycin Trough Levels.",
-      "journal": "CPT: pharmacometrics & systems pharmacology",
+      "id": "43236687",
+      "title": "Severe Acute Liver Injury Associated with Repeated Supratherapeutic Paracetamol Administration in a 10-Month-Old Infant: A Medication-Safety Case Report from Somalia.",
+      "journal": "Drug, healthcare and patient safety",
+      "publicationDate": "2026",
+      "authors": [
+        "Abdulle AM",
+        "Saleh M"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236687/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
+    },
+    {
+      "id": "43236653",
+      "title": "Polypharmacy in Chronic Obstructive Pulmonary Disease: Clinical Associations and Medication-Related Safety Risks in a Multicenter Cross-Sectional Study.",
+      "journal": "International journal of chronic obstructive pulmonary disease",
+      "publicationDate": "2026",
+      "authors": [
+        "Naycı S",
+        "Polat Yuluğ D",
+        "Ozaltin B"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236653/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
+    },
+    {
+      "id": "43236570",
+      "title": "Healthcare costs associated with Lyme disease in children residing in high-incidence regions in the United States: a retrospective, claims-based cohort study.",
+      "journal": "Frontiers in pediatrics",
+      "publicationDate": "2026",
+      "authors": [
+        "Yu H",
+        "Fee RM",
+        "Gould LH"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236570/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
+    },
+    {
+      "id": "43236548",
+      "title": "Quercetin and Related Bioflavonoids: Structural Characteristics, Pharmacokinetics, Pharmacological and Biological Activities, Toxicological Effects, and Applications to Diseases.",
+      "journal": "MedComm",
       "publicationDate": "2027 Jan",
       "authors": [
-        "Santamaria AS",
-        "Grassi M",
-        "Lammers T"
+        "Wang X",
+        "Hu L",
+        "Liu W"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43229768/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236548/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     },
     {
-      "id": "43229762",
-      "title": "A systematic review and meta-analysis on neuropsychiatric adverse events with leukotriene receptor antagonists in children: An EAACI task force report.",
-      "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
-      "publicationDate": "2026 Dec",
+      "id": "43236509",
+      "title": "A review on electrochemical methods for measuring antioxidant capacity of plant extracts using carbon based electrodes.",
+      "journal": "RSC advances",
+      "publicationDate": "2026 Dec 23",
       "authors": [
-        "Moliszewska K",
-        "Dumycz K",
-        "Karwowska K"
+        "Kassa A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43229762/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236509/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     },
     {
-      "id": "43229761",
-      "title": "CYP3A Activity in Patients With Systemic Sclerosis Before and After Fecal Microbiota Transplantation.",
-      "journal": "Clinical and translational science",
-      "publicationDate": "2027 Jan",
+      "id": "43236483",
+      "title": "The multifaced of genus Calotropis: integrating phytochemistry, traditional medicine, pharmacological activities, ecological resilience, and toxicity for modern drug discovery.",
+      "journal": "Frontiers in pharmacology",
+      "publicationDate": "2026",
       "authors": [
-        "Grasdal M",
-        "de Muinck EJ",
-        "Trosvik P"
+        "Mohammed HA",
+        "Ismail A",
+        "Ismail M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43229761/",
-      "retrievedAt": "2026-12-23T14:36:52.384Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43236483/",
+      "retrievedAt": "2026-12-24T14:36:06.953Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
