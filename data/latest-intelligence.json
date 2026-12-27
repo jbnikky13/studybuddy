@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T13:55:54.419Z",
+  "generatedAt": "2026-12-27T14:10:18.204Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/27",
-    "through": "2026/12/26",
+    "from": "2026/09/28",
+    "through": "2026/12/27",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,196 +11,191 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43242388",
-      "title": "Choosing the right thread: Suture materials in oral surgery and periodontal surgery - A narrative review, procedure-specific evidence map and the THREAD decision framework.",
-      "journal": "European journal of oral sciences",
+      "id": "43243530",
+      "title": "The Home as an Oncology Treatment Site: A Medication-Safety Framework for Oral Anticancer Therapy in Children, Adolescents, and Young Adults With Cancer.",
+      "journal": "Journal of pediatric hematology/oncology",
+      "publicationDate": "2026 Dec 22",
+      "authors": [
+        "Otufowora A",
+        "Okusanya A",
+        "Okusanya A"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243530/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
+    },
+    {
+      "id": "43243381",
+      "title": "Chitosan oligosaccharide engineered selenium nanoparticles: Size-dependent antioxidant activity and in vivo anti-aging performance.",
+      "journal": "Carbohydrate polymers",
+      "publicationDate": "2027 Jan 1",
+      "authors": [
+        "Liu Y",
+        "Zhang X",
+        "Zhang M"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243381/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
+    },
+    {
+      "id": "43243315",
+      "title": "Do QT-prolonging medications cause major adverse cardiac events (QTP-MACE)? Protocol for an electronic medical record platform observational study.",
+      "journal": "BMJ open",
       "publicationDate": "2026 Dec 26",
       "authors": [
-        "Moore R",
-        "Coulthard P",
-        "Naik VK"
+        "Holbrook A",
+        "Verma A",
+        "Ma J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242388/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243315/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43242351",
-      "title": "Leveraging on HIV chronic-care platform for hypertension care in Kinshasa.",
-      "journal": "International health",
+      "id": "43243307",
+      "title": "Dynamic balance in turbulence: a descriptive phenomenological study of emergency nurses' adaptive expertise in medication interruption management in a tertiary hospital emergency department in China.",
+      "journal": "BMJ open",
       "publicationDate": "2026 Dec 26",
       "authors": [
-        "Neze-Sebakunzi J",
-        "Ceffa S",
-        "Bayikiele Kilonga N"
+        "Lin T",
+        "Zhang X"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242351/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243307/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43242192",
-      "title": "An Algorithm for Mapping Treatment Sequences of Patients With COPD: Development and Application in A Canadian Cohort.",
-      "journal": "Pharmacoepidemiology and drug safety",
-      "publicationDate": "2027 Jan",
+      "id": "43243262",
+      "title": "Increasing Carbapenem Non-Susceptibility, High Rates In Klebsiella pneumoniae And The Acinetobacter baumannii Complex, And Limited In Vitro Empiric Regimen Coverage Among Intra-Abdominal Bacterial Isolates At A Tertiary-Care Hospital In Southwestern Saudi Arabia, 2012 To 2024: A Laboratory-Based Surveillance Study.",
+      "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+      "publicationDate": "2026 Dec 26",
       "authors": [
-        "Ogbodo SC",
-        "Dahl M",
-        "Platt RW"
+        "Abdelrahim IM",
+        "Alqahtani AJ",
+        "Somily AM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242192/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243262/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43242123",
-      "title": "Delivering Age-Friendly Pharmacy Practice for Older Adults With Diabetes and Chronic Kidney Disease: Applying the 4Ms Framework.",
-      "journal": "Journal of the American College of Clinical Pharmacy : JACCP",
-      "publicationDate": "2027 Jan",
+      "id": "43243251",
+      "title": "Sulfamethoxazole Therapeutic Drug Monitoring and Clinical Outcomes in Critically Ill Patients With Pneumocystis Pneumonia.",
+      "journal": "International journal of antimicrobial agents",
+      "publicationDate": "2026 Dec 26",
       "authors": [
-        "Salama L",
-        "Myran L",
-        "Cardone KE"
+        "Robinson J",
+        "Sohani ZN",
+        "Khattar G"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242123/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243251/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43242107",
-      "title": "Serum methotrexate after intrathecal dosing in childhood leukaemia.",
-      "journal": "British journal of haematology",
-      "publicationDate": "2026 Dec 25",
+      "id": "43243243",
+      "title": "Evaluation of a value-based care pharmacy medication adherence escalation pathway.",
+      "journal": "Journal of the American Pharmacists Association : JAPhA",
+      "publicationDate": "2026 Dec 26",
       "authors": [
-        "Jastaniah W",
-        "Bayoumy M",
-        "Kamel S"
+        "Stanger E",
+        "Milkovich S",
+        "Parker M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242107/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243243/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43242097",
-      "title": "The place of risperidone modified-release injection among newer long-acting injectable antipsychotics in Australia: A focussed clinical commentary.",
-      "journal": "Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
-      "publicationDate": "2026 Dec 25",
+      "id": "43243242",
+      "title": "Pharmacy in rural areas: Hope despite challenges.",
+      "journal": "Journal of the American Pharmacists Association : JAPhA",
+      "publicationDate": "2026 Dec 26",
       "authors": [
-        "Hope J",
-        "Keks NA",
-        "Copolov D"
+        "Harpe SE"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242097/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243242/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43242092",
-      "title": "Randomized, Double-Blind, Placebo-Controlled Study of Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the PIKfyve Inhibitor VRG50635.",
-      "journal": "Clinical and translational science",
-      "publicationDate": "2027 Jan",
+      "id": "43243241",
+      "title": "Factors associated with daily over-the-counter medicine and herbal supplement use among US adults: A cross-sectional survey.",
+      "journal": "Journal of the American Pharmacists Association : JAPhA",
+      "publicationDate": "2026 Dec 26",
       "authors": [
-        "Smits LMG",
-        "Heuberger JAAC",
-        "Choi I"
+        "Showole N",
+        "Sawesi S",
+        "Rashrash M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242092/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243241/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43242045",
-      "title": "Liu Shen Wan Suppresses Immune Escape in Esophageal Cancer by Downregulating L-Arginine Levels via mTOR Signaling Pathway.",
-      "journal": "Journal of gastroenterology and hepatology",
-      "publicationDate": "2026 Dec 25",
+      "id": "43243230",
+      "title": "The pharmacokinetics of orally and intravenously administered 17β-estradiol in mice.",
+      "journal": "Steroids",
+      "publicationDate": "2026 Dec 26",
       "authors": [
-        "Zhang H",
-        "Gong H",
-        "Yin D"
+        "Medubi KM",
+        "Meyer MJ",
+        "Toriola MA"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242045/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243230/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43242044",
-      "title": "Parallax: Population-Boosted Neural Amortized Inference for NLME Models.",
-      "journal": "CPT: pharmacometrics & systems pharmacology",
-      "publicationDate": "2027 Jan",
+      "id": "43243218",
+      "title": "Extraction process optimization of Schisandra chinensis (Turcz.) Baill. Compounds using artificial neural networks and evaluation of anti-fatigue activity.",
+      "journal": "Fitoterapia",
+      "publicationDate": "2026 Dec 26",
       "authors": [
-        "Goyal RK",
-        "Mensing S",
-        "Fröhlich H"
+        "Mao S",
+        "Li J",
+        "Guo M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242044/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243218/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     },
     {
-      "id": "43241951",
-      "title": "Mavacamten in patients with hypertrophic cardiomyopathy and midventricular obstruction: a real-world study in China.",
-      "journal": "Open heart",
-      "publicationDate": "2026 Dec 25",
+      "id": "43243211",
+      "title": "Ceftazidime-avibactam utilization and mortality in a tertiary hospital in Jazan, Saudi Arabia (2019-2021).",
+      "journal": "Journal of global antimicrobial resistance",
+      "publicationDate": "2026 Dec 26",
       "authors": [
-        "Shi H",
-        "Yang W",
-        "Zhou N"
+        "Alamer E"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43241951/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
-    },
-    {
-      "id": "43241937",
-      "title": "Preservation of an infected cardiac implantable electronic device and lower limb by localised high-concentration antibiotic administration and simplified surgery.",
-      "journal": "BMJ case reports",
-      "publicationDate": "2026 Dec 25",
-      "authors": [
-        "Topaz M",
-        "Mazo A",
-        "DeSimone DC"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43241937/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
-    },
-    {
-      "id": "43241917",
-      "title": "Gallbladder-related Adverse Events and Acute Pancreatitis with Semaglutide 2.4 mg across the STEP Programme.",
-      "journal": "Diabetes & metabolism",
-      "publicationDate": "2026 Dec 25",
-      "authors": [
-        "Singh AK",
-        "Singh A",
-        "Singh R"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43241917/",
-      "retrievedAt": "2026-12-26T13:55:54.419Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243211/",
+      "retrievedAt": "2026-12-27T14:10:18.204Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
