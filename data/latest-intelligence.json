@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T17:27:27.429Z",
+  "generatedAt": "2026-12-29T15:34:53.105Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/09/29",
-    "through": "2026/12/28",
+    "from": "2026/09/30",
+    "through": "2026/12/29",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,194 +11,196 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43244982",
-      "title": "Pharmacokinetics and Safety of Trimethoprim-Sulphamethoxazole Following Single-Dose Oral Administration in Healthy North Island Brown Kiwi (Apteryx mantelli) Chicks.",
-      "journal": "Journal of avian medicine and surgery",
-      "publicationDate": "2026 Dec",
-      "authors": [
-        "Scheltema E",
-        "Singh P",
-        "Howe L"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244982/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
-    },
-    {
-      "id": "43244904",
-      "title": "Lactobacillus spp. and G. vaginalis interactions with griffithsin, a candidate for topical HIV prevention.",
-      "journal": "Microbiology spectrum",
+      "id": "43250224",
+      "title": "Factors Associated With Model Discrepancies in Bayesian-Estimated AUC During Initial Vancomycin Therapeutic Drug Monitoring.",
+      "journal": "Therapeutic drug monitoring",
       "publicationDate": "2026 Dec 28",
       "authors": [
-        "Barnable P",
-        "Verma N",
-        "Asowata OE"
+        "Shimizu Y",
+        "Endo A",
+        "Yoshida M"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244904/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43250224/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
     },
     {
-      "id": "43244762",
-      "title": "Antibiotic Utilization in Hospitalized Children: A Single-Center Point Prevalence Survey.",
-      "journal": "Pediatrics international : official journal of the Japan Pediatric Society",
-      "publicationDate": "2027 Jan-Dec",
-      "authors": [
-        "Peleg G",
-        "Kraus S",
-        "Levy D"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244762/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
-    },
-    {
-      "id": "43244741",
-      "title": "Innate immune activation and metabolic stress biomarkers in major trauma and severe burn injury: clinical utility in critical care.",
-      "journal": "Journal of injury & violence research",
-      "publicationDate": "2026 Dec 28",
-      "authors": [
-        "Ghorbani Z",
-        "Soroush A",
-        "Jalilian N"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244741/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
-    },
-    {
-      "id": "43244686",
-      "title": "[Mechanisms of licochalcone A in alleviating acetaminophen-induced acute liver injury in mice: a network pharmacology and machine learning-based study].",
-      "journal": "Zhejiang da xue xue bao. Yi xue ban = Journal of Zhejiang University. Medical sciences",
-      "publicationDate": "2026 Dec 28",
-      "authors": [
-        "Fan J",
-        "Fu Y",
-        "Niu J"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244686/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
-    },
-    {
-      "id": "43244652",
-      "title": "Impact of a Community Clinical Trials Curriculum in Empowering Research Advocates and Improving Research Participation.",
-      "journal": "Progress in community health partnerships : research, education, and action",
+      "id": "43250099",
+      "title": "Understanding and improving care with medicines provided by pharmacist prescribers for people with mental illness in the community: A sequential multi-method study.",
+      "journal": "PloS one",
       "publicationDate": "2026",
       "authors": [
-        "Bolajoko O",
-        "Crook J",
-        "Katrina C"
+        "Alsaeed BA",
+        "Hall J",
+        "Rashid Z"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244652/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43250099/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
     },
     {
-      "id": "43244548",
-      "title": "Buyang Huanwu Decoction Ameliorates H1N1-Induced Lung Injury and Fibrotic Remodeling: Potential Involvement of the NLRP3/Caspase-1 Signaling Pathway.",
-      "journal": "Immunity, inflammation and disease",
-      "publicationDate": "2026 Dec",
+      "id": "43250086",
+      "title": "Quality improvement interventions to improve blood culture service for sepsis management in low- and middle-income countries: A scoping review.",
+      "journal": "PLOS global public health",
+      "publicationDate": "2026",
       "authors": [
-        "Feng F",
-        "An Y",
-        "Shi Y"
+        "Mwaturura T",
+        "Hettle D",
+        "Gray K"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244548/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43250086/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
     },
     {
-      "id": "43244479",
-      "title": "Synthesis, Molecular Docking Study, Pharmacokinetics, Density Functional Theory Studies, and Evaluation of Antibacterial and Antioxidant Activities of Acetamido Thiazole Derivatives.",
-      "journal": "ChemistryOpen",
-      "publicationDate": "2027 Jan",
+      "id": "43250075",
+      "title": "Global Pharmacist Practices Centered on the Care of People Using Cannabis sativa: A Scoping Review Protocol.",
+      "journal": "Journal of evaluation in clinical practice",
+      "publicationDate": "2027 Feb",
       "authors": [
-        "Alemayehu L",
-        "Dekebo A",
-        "Kerayu BA"
+        "Medeiros LA",
+        "Moraes BF",
+        "Freitas GRM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244479/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43250075/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
     },
     {
-      "id": "43244294",
-      "title": "Assessment of the Incidence of Post-Exposure Primary Lung Cancer in Adults with Type 2 Diabetes Mellitus Treated with Technosphere Insulin (Afrezza): A Real-World Evidence Study.",
-      "journal": "Diabetes technology & therapeutics",
-      "publicationDate": "2026 Dec 27",
+      "id": "43250016",
+      "title": "Discrete Pain behavior without detectable systemic inflammation in a rat unicortical femoral defect model: A platform for analgesic screening.",
+      "journal": "PloS one",
+      "publicationDate": "2026",
       "authors": [
-        "Singer JR",
-        "Jaffe K",
-        "Sylvan J"
+        "Lotfollahi Soudmand S",
+        "Safi S",
+        "Fattahian H"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244294/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43250016/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
     },
     {
-      "id": "43244293",
-      "title": "Medicinal Chemistry Means Hope: Chemists Invent Drugs and Drugs Save Lives.",
-      "journal": "ChemMedChem",
+      "id": "43250011",
+      "title": "Antibiotic Stewardship in Sub-Saharan African Burn Care: A Scoping Review of Implementation Gaps and a Proposed Phased Roadmap.",
+      "journal": "Annals of African medicine",
       "publicationDate": "2026 Dec 28",
       "authors": [
-        "Weaver DF"
+        "Ibrahim A",
+        "Abubakar ML",
+        "Kabir AM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244293/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43250011/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
     },
     {
-      "id": "43244286",
-      "title": "A pharmacist-led quality improvement initiative to increase antifracture medication prescribing following fragility hip fracture.",
-      "journal": "Journal of hospital medicine",
-      "publicationDate": "2026 Dec 27",
+      "id": "43249976",
+      "title": "Noninfectious Pneumonitis Associated With Ruxolitinib Therapy in a Patient With Polycythemia Vera: A Rare Adverse Event.",
+      "journal": "Cureus",
+      "publicationDate": "2026 Nov",
       "authors": [
-        "Silverstein WK",
-        "Cantor N",
-        "Silverman M"
+        "Coimbra A",
+        "Bonito I",
+        "Andrade A"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244286/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43249976/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
     },
     {
-      "id": "43244197",
-      "title": "Translation Limitations of Preclinical Models in Alzheimer's Disease: Mechanistic Gaps and Emerging Human-Relevant Platforms.",
-      "journal": "Current pharmaceutical design",
-      "publicationDate": "2026 Dec 24",
+      "id": "43249908",
+      "title": "Comparative effectiveness of obesity treatments after initial therapy with semaglutide or tirzepatide: a target trial emulation using data from Cleveland Clinic electronic health records.",
+      "journal": "EClinicalMedicine",
+      "publicationDate": "2026 Dec",
       "authors": [
-        "Roy KK",
-        "Mehta DK",
-        "Das R"
+        "Gasoyan H",
+        "Boyer CB",
+        "Isakoff R"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244197/",
-      "retrievedAt": "2026-12-28T17:27:27.429Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43249908/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
+    },
+    {
+      "id": "43249840",
+      "title": "The cost-effectiveness of interventions for managing multiple long-term conditions: a systematic review of global evidence.",
+      "journal": "EClinicalMedicine",
+      "publicationDate": "2026 Dec",
+      "authors": [
+        "Banstola A",
+        "Sagtani RA",
+        "Shenoy MS"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43249840/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
+    },
+    {
+      "id": "43249827",
+      "title": "Plant-derived exosome-like nanovesicles in acute kidney injury: gut-kidney axis, evidence, and translational challenges.",
+      "journal": "Frontiers in pharmacology",
+      "publicationDate": "2026",
+      "authors": [
+        "Pan J",
+        "Deng Q",
+        "Xia L"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43249827/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
+    },
+    {
+      "id": "43249816",
+      "title": "Knowledge, Attitudes, and Factors Associated With Perceived Barriers to Deprescribing Among Medical Doctors in a Tertiary Care Hospital in Nepal: A Cross-Sectional Study.",
+      "journal": "Public health challenges",
+      "publicationDate": "2026 Dec",
+      "authors": [
+        "Sankhi S",
+        "Marasine NR",
+        "Ghimire R"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43249816/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
+    },
+    {
+      "id": "43249785",
+      "title": "From eligibility to labeling: a registry-to-publication study of pediatric evidence traceability in vitiligo drug development.",
+      "journal": "Frontiers in pharmacology",
+      "publicationDate": "2026",
+      "authors": [
+        "Li W",
+        "Fu D",
+        "Zhu X"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43249785/",
+      "retrievedAt": "2026-12-29T15:34:53.105Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
