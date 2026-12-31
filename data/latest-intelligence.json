@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T14:50:55.822Z",
+  "generatedAt": "2026-12-31T15:00:42.564Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/10/01",
-    "through": "2026/12/30",
+    "from": "2026/10/02",
+    "through": "2026/12/31",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,196 +11,195 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43255816",
-      "title": "Warming the vulnerable brain: intraoperative thermal stability and perioperative neurocognitive disorders in frail older adults undergoing major non-cardiac surgery.",
-      "journal": "Frontiers in aging neuroscience",
-      "publicationDate": "2026",
+      "id": "43259526",
+      "title": "Australian-New Zealand Guideline for Therapeutic Drug Monitoring during tuberculosis treatment, endorsed by Australasian Society for Infectious Diseases (ASID), Advanced Pharmacy Australia (AdPha), Australasian Clinical Tuberculosis Network (ACTnet) and Australian Society for Antimicrobials (ASA).",
+      "journal": "Internal medicine journal",
+      "publicationDate": "2026 Dec 31",
       "authors": [
-        "Wu Y",
-        "Wang G",
-        "Yang D"
+        "Grey V",
+        "Cho JG",
+        "Denholm JT"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255816/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259526/",
+      "retrievedAt": "2026-12-31T15:00:42.563Z"
     },
     {
-      "id": "43255771",
-      "title": "Safety and pharmacokinetics of the cannabinoid type 2 receptor agonist NTRX-07.",
-      "journal": "Alzheimer's & dementia (New York, N. Y.)",
-      "publicationDate": "2027 Jan-Mar",
+      "id": "43259504",
+      "title": "Central Nervous System Opportunistic Infection Signals Across Targeted Immune Therapies: A FAERS-JADER Pharmacovigilance and Network Study.",
+      "journal": "CNS neuroscience & therapeutics",
+      "publicationDate": "2027 Jan",
       "authors": [
-        "Foss JF",
-        "Kiraly M",
-        "Giordano T"
+        "Tang B",
+        "Cao F",
+        "Han C"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255771/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259504/",
+      "retrievedAt": "2026-12-31T15:00:42.563Z"
     },
     {
-      "id": "43255679",
-      "title": "Medication burden and recorded potential drug-drug interactions in hospitalized patients with diabetes: an opportunity-adjusted analysis.",
-      "journal": "Frontiers in drug safety and regulation",
-      "publicationDate": "2026",
+      "id": "43259469",
+      "title": "Ursodeoxycholic acid suppresses non-small cell lung cancer cell growth through the SKP2/NCOA4 axis.",
+      "journal": "British journal of pharmacology",
+      "publicationDate": "2026 Dec 31",
       "authors": [
-        "Shah SS",
-        "Ahmad I",
-        "Bangash SA"
+        "Ma L",
+        "Peng S",
+        "Li W"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255679/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259469/",
+      "retrievedAt": "2026-12-31T15:00:42.563Z"
     },
     {
-      "id": "43255672",
-      "title": "Exploring the mechanism of phytochemicals from herbs in the treatment of ovarian cancer based on bioinformatics, network pharmacology and molecular dynamics analysis.",
-      "journal": "Frontiers in bioinformatics",
-      "publicationDate": "2026",
+      "id": "43259402",
+      "title": "Shigella in men who have sex with men: a comparison of laboratory-confirmed cases across primary care, hospital, and sexual health settings in Brighton, UK.",
+      "journal": "Journal of public health (Oxford, England)",
+      "publicationDate": "2026 Dec 31",
       "authors": [
-        "Wang X",
-        "Yun H",
-        "Liu R"
+        "Rabuszko L",
+        "Stevens M",
+        "Tarn H"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255672/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259402/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     },
     {
-      "id": "43255669",
-      "title": "Erodii Herba Geranii Herba: progress in traditional uses, phytochemistry, pharmacology, practical applications, quality and safety evaluation.",
-      "journal": "Frontiers in pharmacology",
-      "publicationDate": "2026",
+      "id": "43259302",
+      "title": "[The view of Macgowan on Chinese medicine and the Sino-Western medical communication in the 19(th) Century].",
+      "journal": "Zhonghua yi shi za zhi (Beijing, China : 1980)",
+      "publicationDate": "2026 Nov 28",
       "authors": [
-        "Shi W",
-        "Wei W",
-        "Zhao X"
+        "Cao WT",
+        "Tian L"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255669/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259302/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     },
     {
-      "id": "43255658",
-      "title": "Ascites-derived organoids for assessment of treatment response and clinical management in ovarian cancer: a case report observation.",
-      "journal": "Frontiers in bioengineering and biotechnology",
-      "publicationDate": "2026",
+      "id": "43259266",
+      "title": "Evaluating the Intoxicating Potential of Cannabinol (CBN): A Review of Human Evidence.",
+      "journal": "Cannabis and cannabinoid research",
+      "publicationDate": "2026 Dec 30",
       "authors": [
-        "Arias-Diaz AE",
-        "Fernandez-Diaz N",
-        "Perez-Beliz E"
+        "Haghdoost M",
+        "Vandrey R",
+        "Bonn-Miller MO"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255658/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259266/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     },
     {
-      "id": "43255596",
-      "title": "Protective effect of qingwen baidu decoction against acute lung injury: association with the regulation of PI3K/Akt and p53 axes.",
-      "journal": "Frontiers in pharmacology",
-      "publicationDate": "2026",
+      "id": "43259192",
+      "title": "Systemic Exposure and Disposition Characteristics of Amygdalin along with Its Key Metabolite Prunasin: A Study on Metabolism, Preparation, and Pharmacokinetics by UHPLC-Q/TOF-MS and UHPLC-MS/MS.",
+      "journal": "Journal of separation science",
+      "publicationDate": "2027 Jan",
       "authors": [
-        "Yan L",
-        "Zhen Y",
-        "Hu J"
+        "Liu W",
+        "Hu X",
+        "Xie Q"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255596/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259192/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     },
     {
-      "id": "43255589",
-      "title": "Integrative single-cell transcriptomics, network pharmacology and in vitro assays predict potential tumor-microenvironment-associated signatures and characterize PPARD-associated anti-tumor effects of Chaihu Longgu Muli Decoction in lung adenocarcinoma.",
-      "journal": "Frontiers in immunology",
-      "publicationDate": "2026",
+      "id": "43259191",
+      "title": "Biofilm Associated Complications in Hospital Setting: A Review.",
+      "journal": "Mymensingh medical journal : MMJ",
+      "publicationDate": "2027 Jan",
       "authors": [
-        "Zhang H",
-        "Yin D",
-        "Gao H"
+        "Chakrabarty R",
+        "Rudra S",
+        "Chakrabarty P"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255589/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259191/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     },
     {
-      "id": "43255588",
-      "title": "Characterization of Antimicrobial Resistance Among Pediatric Uropathogens in a Ghanaian Tertiary Care Facility.",
-      "journal": "Pediatric discovery",
-      "publicationDate": "2026 Dec 28",
+      "id": "43259166",
+      "title": "Barriers to Report Adverse Drug Reaction by Hospital Doctors in Dhaka, Bangladesh: A Cross Sectional Study.",
+      "journal": "Mymensingh medical journal : MMJ",
+      "publicationDate": "2027 Jan",
       "authors": [
-        "Walana W",
-        "Gyilbagr F",
-        "Mwintumah TK"
+        "Huda S",
+        "Rowshan MM",
+        "Yesmin F"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255588/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259166/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     },
     {
-      "id": "43255545",
-      "title": "Associations between generative AI experiences, basic psychological need satisfaction and frustration, and major identity and pre-service vocational identity among pharmacy undergraduates: a cross-sectional survey.",
-      "journal": "Frontiers in public health",
-      "publicationDate": "2026",
+      "id": "43259150",
+      "title": "Antibacterial Activities of Ethanolic Extract of Black Mustard (Brassica nigra) Seeds against Three Most Common Organisms: Staphylococcus aureus, Escherichia coli and Pseudomonas aeruginosa.",
+      "journal": "Mymensingh medical journal : MMJ",
+      "publicationDate": "2027 Jan",
       "authors": [
-        "Li Z",
-        "Jiang T",
-        "Xu L"
+        "Hossain KM",
+        "Saha BC",
+        "Khan MM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255545/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259150/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     },
     {
-      "id": "43255531",
-      "title": "Interpretable machine learning for identifying isolated viral infection and supporting antibiotic reassessment in fever-clinic patients with acute respiratory infection.",
-      "journal": "Frontiers in medicine",
-      "publicationDate": "2026",
+      "id": "43259103",
+      "title": "Jian-Pi-Hua-Zhuo Decoction Ameliorates Aromatase Inhibitor-Induced Dyslipidemia in a Mouse Model of Postoperative Postmenopausal Breast Cancer Involving the ERα-LDLR Axis.",
+      "journal": "Integrative cancer therapies",
+      "publicationDate": "2026 Jan-Dec",
       "authors": [
-        "Niu B",
-        "Wang R",
+        "Wang S",
+        "Li L",
         "Wang Y"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255531/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259103/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     },
     {
-      "id": "43255521",
-      "title": "Conjunctivitis-centered ocular adverse-event reporting with lebrikizumab compared with dupilumab and tralokinumab in atopic dermatitis: a contemporaneous active-comparator pharmacovigilance study.",
-      "journal": "Frontiers in medicine",
-      "publicationDate": "2026",
+      "id": "43259089",
+      "title": "Characterizing pharmacy access by continuous drive time improves understanding beyond fixed pharmacy desert thresholds.",
+      "journal": "Research in social & administrative pharmacy : RSAP",
+      "publicationDate": "2026 Dec 9",
       "authors": [
-        "Cheng H",
-        "Zhang X",
-        "Zhou D"
+        "Van't Hof JR",
+        "Van Riper DC",
+        "Chiu T"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43255521/",
-      "retrievedAt": "2026-12-30T14:50:55.822Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259089/",
+      "retrievedAt": "2026-12-31T15:00:42.564Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
