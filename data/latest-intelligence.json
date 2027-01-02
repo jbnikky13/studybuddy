@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T15:32:04.842Z",
+  "generatedAt": "2027-01-02T14:13:45.272Z",
   "query": "(\"pharmacology\"[Title/Abstract] OR \"pharmacy\"[Title/Abstract] OR pharmacist*[Title/Abstract] OR pharmacovigilance[Title/Abstract] OR \"drug safety\"[Title/Abstract] OR \"medication safety\"[Title/Abstract] OR \"antimicrobial stewardship\"[Title/Abstract] OR \"pharmaceutical care\"[Title/Abstract] OR \"adverse drug reaction\"[Title/Abstract] OR pharmacokinetics[Title/Abstract] OR pharmacodynamics[Title/Abstract] OR \"drug interaction\"[Title/Abstract] OR \"medicine recall\"[Title/Abstract])",
   "indexDateWindow": {
-    "from": "2026/10/03",
-    "through": "2027/01/01",
+    "from": "2026/10/04",
+    "through": "2027/01/02",
     "dateType": "PubMed entry date"
   },
   "source": "National Library of Medicine PubMed via NCBI E-utilities",
@@ -11,193 +11,196 @@
   "recordCount": 12,
   "records": [
     {
-      "id": "43264268",
-      "title": "Efficacy of tailored interventions aimed at improving adherence to blood pressure lowering interventions: findings from a systematic review and meta-analysis.",
+      "id": "43266585",
+      "title": "Blood-Absorbed Components of Fufang Yinbai Mixture Identified by UHPLC-Q-Exactive-MS/MS: Protective Effects and Potential Mechanisms Against ANIT-Induced Cholestatic Injury Based on Network Pharmacology, Molecular Docking, and Exploratory Serum-Based Investigation.",
+      "journal": "Biomedical chromatography : BMC",
+      "publicationDate": "2027 Feb",
+      "authors": [
+        "Zhang L",
+        "Tong Q",
+        "Shao Y"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266585/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
+    },
+    {
+      "id": "43266540",
+      "title": "A clinical study of safety, tolerability, pharmacokinetics, pharmacodynamics and food effect of prodrug X842 (Linaprazan Glurate), a novel potassium-competitive acid blocker, in single and multiple dosing in Chinese healthy subjects.",
       "journal": "Frontiers in medicine",
       "publicationDate": "2026",
       "authors": [
-        "Croce A",
-        "Vigoré M",
-        "Ciotta A"
+        "Li Q",
+        "Lu M",
+        "Zhou L"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43264268/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266540/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     },
     {
-      "id": "43264214",
-      "title": "Serious adverse event reporting patterns following AAV gene therapy: product-specific FAERS analyses of Elevidys and Zolgensma with implications for critical care.",
-      "journal": "Frontiers in medicine",
+      "id": "43266535",
+      "title": "A Community Pharmacy Dispensing Error Masquerading As Recurrent Stroke: Clozapine Substituted for Clopidogrel in an Elderly Man.",
+      "journal": "Cureus",
+      "publicationDate": "2026 Dec",
+      "authors": [
+        "Bokhoor P",
+        "Zhang AR",
+        "Tan QT"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266535/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
+    },
+    {
+      "id": "43266501",
+      "title": "Bacteriological Profile and Antimicrobial Susceptibility Patterns of Ear Discharge Isolates at a Tertiary Care Hospital in Mogadishu, Somalia: A Six-Year Retrospective Study (2020-2025).",
+      "journal": "Infection and drug resistance",
       "publicationDate": "2026",
       "authors": [
-        "Meng X",
-        "Song S"
+        "Nor LA",
+        "Ibrahim AH",
+        "Doğan S"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43264214/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266501/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     },
     {
-      "id": "43264154",
-      "title": "A taxonomy of integrals for pharmacometrics: what machine learning and artificial intelligence change, and what they cannot.",
-      "journal": "Journal of pharmacy & pharmaceutical sciences : a publication of the Canadian Society for Pharmaceutical Sciences, Societe canadienne des sciences pharmaceutiques",
+      "id": "43266489",
+      "title": "Hepatocellular Injury After Switching from Enzalutamide to Darolutamide in a Patient Receiving Atorvastatin: A Suspected Drug-Drug Interaction with Possible Clopidogrel Contribution: A Case Report.",
+      "journal": "Drug, healthcare and patient safety",
       "publicationDate": "2026",
       "authors": [
-        "Gilzad Kohan H",
-        "Kim S"
+        "Zheng Q",
+        "Li X",
+        "Wu N"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43264154/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266489/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     },
     {
-      "id": "43264045",
-      "title": "Death, bloodstream infections, and exploratory risk analysis of non-neutropenic fever in Kenyan children with cancer.",
+      "id": "43266439",
+      "title": "Coenzyme Q10 ameliorates lipid peroxidation end product-induced podocyte injury in diabetic nephropathy: integrated in silico and in vivo evaluation.",
+      "journal": "Frontiers in molecular biosciences",
+      "publicationDate": "2026",
+      "authors": [
+        "Talari A",
+        "Mandava K",
+        "Komati A"
+      ],
+      "sourceType": "PubMed bibliographic record",
+      "evidenceType": "Not assessed — inspect the original record",
+      "jurisdiction": "International research literature",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266439/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
+    },
+    {
+      "id": "43266405",
+      "title": "Bridging scales in precision oncology: integrating tumor organoids with porcine cancer models.",
       "journal": "Frontiers in oncology",
       "publicationDate": "2026",
       "authors": [
-        "Osore I",
-        "Gichemi A",
-        "Nyamusi L"
+        "Simões LD",
+        "Wedy RAA",
+        "Seixas FK"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43264045/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266405/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     },
     {
-      "id": "43264001",
-      "title": "Characterization of recorded time-to-onset patterns in autonomic adverse-event reports following human papillomavirus vaccination: a VAERS pharmacovigilance study, 2006-2025.",
-      "journal": "Frontiers in public health",
+      "id": "43266297",
+      "title": "The role of pharmacokinetics, pharmacodynamics and cytochrome P450 enzymes in ethnopharmacology and the implication on safety and efficacy.",
+      "journal": "Frontiers in pharmacology",
       "publicationDate": "2026",
       "authors": [
-        "Zhang CJ",
-        "Wang YL",
-        "Ma XD"
+        "Mulay V",
+        "Mukherjee S",
+        "Parmar V"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43264001/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266297/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     },
     {
-      "id": "43263948",
-      "title": "Therapeutic drug monitoring in paediatric inflammatory bowel disease: An ESPGHAN position statement.",
-      "journal": "Journal of pediatric gastroenterology and nutrition",
-      "publicationDate": "2027 Jan 1",
+      "id": "43266252",
+      "title": "Post-market surveillance to combat substandard and falsified antimalarials and antibiotics: A return on investment analysis in Tanzania.",
+      "journal": "The journal of medicine access",
+      "publicationDate": "2026 Jan-Dec",
       "authors": [
-        "Assa A",
-        "Bronsky J",
-        "de Ridder L"
+        "Ozawa S",
+        "Higgins CR",
+        "Fimbo AM"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263948/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266252/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     },
     {
-      "id": "43263910",
-      "title": "Enzymatic Glucosylation as a Tool to Modulate the Pharmacokinetics of Radiochelates.",
-      "journal": "Bioconjugate chemistry",
-      "publicationDate": "2027 Jan 1",
+      "id": "43266241",
+      "title": "Analysis of drugs associated with psychotic adverse events: A literature review of case reports and labeling information.",
+      "journal": "Therapeutic advances in drug safety",
+      "publicationDate": "2026",
       "authors": [
-        "Amason EK",
-        "Motz RN",
-        "DeLuca MC"
+        "Kwon S",
+        "Kwon JW",
+        "Ryu J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263910/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266241/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     },
     {
-      "id": "43263864",
-      "title": "Comparison of the effectiveness of pirfenidone with corticosteroids in post- COVID fibrosis: A quasi experimental study.",
-      "journal": "JPMA. The Journal of the Pakistan Medical Association",
-      "publicationDate": "2026 Nov",
+      "id": "43266197",
+      "title": "Cross-product data support for interpreting payload-toxicity signals across U.S.-approved antibody-drug conjugates: A FAERS disproportionality analysis with randomized-trial triangulation.",
+      "journal": "Therapeutic advances in drug safety",
+      "publicationDate": "2026",
       "authors": [
-        "Rasheed MR",
-        "Farhat K",
-        "Ali S"
+        "Chen J",
+        "Lin L",
+        "Yang Y"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263864/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266197/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     },
     {
-      "id": "43263641",
-      "title": "Comparative Outcomes of Glucagon-Like Peptide 1 Receptor Agonists and Tirzepatide.",
-      "journal": "Journal of the American Board of Family Medicine : JABFM",
-      "publicationDate": "2026 Dec",
+      "id": "43266194",
+      "title": "Tambiciclib, a selective CDK9 inhibitor, in patients with relapsed or refractory lymphoma: A phase I trial.",
+      "journal": "Therapeutic advances in hematology",
+      "publicationDate": "2026",
       "authors": [
-        "Mortada I",
-        "Paul K",
-        "Kelley-Smith C"
+        "Zhou K",
+        "Li ZM",
+        "Qi J"
       ],
       "sourceType": "PubMed bibliographic record",
       "evidenceType": "Not assessed — inspect the original record",
       "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263641/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
-    },
-    {
-      "id": "43263615",
-      "title": "Comment on 'Cardiovascular risks associated with long-term proton pump inhibitor use': clinical pharmacy perspectives from China.",
-      "journal": "European journal of hospital pharmacy : science and practice",
-      "publicationDate": "2026 Dec 31",
-      "authors": [
-        "Zhou X",
-        "Cao X",
-        "Ji HJ"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263615/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
-    },
-    {
-      "id": "43263535",
-      "title": "Effects of HemoADSORPtion on Vascular Integrity in SePtic Shock (ADSORP-VIP Trial): protocol of a prospective, randomised, controlled, single-centre trial in a tertiary care intensive care unit in Budapest, Hungary.",
-      "journal": "BMJ open",
-      "publicationDate": "2026 Dec 31",
-      "authors": [
-        "Tóth T",
-        "Hollosi J",
-        "Laczkó D"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263535/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
-    },
-    {
-      "id": "43263496",
-      "title": "The Vitamin K Conversation.",
-      "journal": "Neonatal network : NN",
-      "publicationDate": "2026 Dec 30",
-      "authors": [
-        "Glendye DW",
-        "Bell SG"
-      ],
-      "sourceType": "PubMed bibliographic record",
-      "evidenceType": "Not assessed — inspect the original record",
-      "jurisdiction": "International research literature",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263496/",
-      "retrievedAt": "2027-01-01T15:32:04.842Z"
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43266194/",
+      "retrievedAt": "2027-01-02T14:13:45.272Z"
     }
   ],
   "notice": "Research discovery only. Records were recently added to PubMed; the displayed citation/issue date can be later than online publication. Open the original record to check electronic publication details. These records are not verified clinical guidance; check the original paper, applicable guidelines, and official regulator notices before acting."
